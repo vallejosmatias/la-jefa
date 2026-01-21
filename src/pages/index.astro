@@ -1,11 +1,336 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+const course = {
+  brand: "La Jefa",
+  title: "Curso Online de Micropigmentación",
+  subtitle:
+    "Para profesionales que sienten que saben, pero están trabadas y quieren avanzar con seguridad real.",
+  note: "Formación práctica, clara y aplicada a casos reales.",
+  // Links (cambiá por los tuyos)
+  formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSe1QT3d4PytpHtsCuBorjDq3hVPHJUvrMvoDVYpKD-drdq58A/viewform?usp=publish-editor",
+  mpPayUrl: "https://link.mercadopago.com.ar/TU_PAGO",
+  whatsappGroupUrl: "https://chat.whatsapp.com/FqASqcODMgu0A7RZWkReLc", // opcional: si querés mostrarlo post-pago, no lo muestres acá
+  // Precio (texto)
+  priceLabel: "Pago único – Acceso inmediato",
+  price: "$XX.XXX ARS",
+};
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const sections = {
+  pain: [
+    "Sentís que sabés la técnica, pero los resultados no te convencen",
+    "Dudás antes de trabajar con clientas reales",
+    "Te cuesta lograr buena retención o simetría",
+    "Hiciste cursos, pero igual sentís que algo no termina de cerrar",
+    "Estás estancada y no sabés cuál es el siguiente paso",
+  ],
+  learn: [
+    "Fundamentos técnicos explicados de forma clara",
+    "Corrección de errores frecuentes",
+    "Criterio profesional para tomar decisiones",
+    "Enfoque práctico y real",
+    "Acompañamiento dentro de la comunidad",
+  ],
+  forYou: [
+    "Ya estás en el mundo de la micropigmentación",
+    "Te sentís trabada o insegura",
+    "Querés mejorar resultados (no acumular teoría)",
+    "Buscás claridad y criterio profesional",
+  ],
+  notForYou: [
+    "Buscás un curso rápido sin práctica",
+    "No estás dispuesta a revisar y corregir tu forma de trabajar",
+  ],
+  includes: [
+    "Acceso completo al curso online",
+    "Material de apoyo",
+    "Acceso a grupo privado de WhatsApp",
+    "Espacio para consultas y acompañamiento",
+    "Actualizaciones futuras del curso",
+  ],
+  steps: [
+    { title: "Pagás el curso", desc: "Con Mercado Pago (pago único)." },
+    { title: "Accedés al contenido", desc: "Te llega el acceso con las instrucciones." },
+    { title: "Te sumás al grupo", desc: "Entrás al WhatsApp privado del curso." },
+    { title: "Empezás", desc: "Arrancás con guía + comunidad La Jefa." },
+  ],
+};
+
+const nav = [
+  { label: "¿Para quién?", href: "#para-quien" },
+  { label: "Incluye", href: "#incluye" },
+  { label: "Precio", href: "#precio" },
+  { label: "Cómo sigue", href: "#como-sigue" },
+];
+
+const PrimaryBtn = ({ href, label }: { href: string; label: string }) => `
+  <a href="${href}" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold
+    bg-white text-black hover:opacity-90 transition focus:outline-none focus:ring-2 focus:ring-white/60">
+    ${label}
+  </a>
+`;
+
+const GhostBtn = ({ href, label }: { href: string; label: string }) => `
+  <a href="${href}" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold
+    border border-white/20 hover:bg-white/5 transition focus:outline-none focus:ring-2 focus:ring-white/30">
+    ${label}
+  </a>
+`;
+---
 ---
 
 <Layout>
-	<Welcome />
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{course.title} · {course.brand}</title>
+    <meta name="description" content={`${course.subtitle}`} />
+  </head>
+
+  <body class="min-h-screen bg-black text-white antialiased">
+    <!-- BG -->
+    <div aria-hidden="true" class="fixed inset-0 -z-10">
+      <div class="absolute inset-0 opacity-80 bg-[radial-gradient(900px_500px_at_20%_10%,rgba(255,255,255,0.10),transparent_55%),radial-gradient(900px_500px_at_80%_30%,rgba(255,255,255,0.06),transparent_55%),radial-gradient(900px_500px_at_60%_90%,rgba(255,255,255,0.08),transparent_55%)]"></div>
+      <div class="absolute inset-0 opacity-30 bg-[linear-gradient(to_bottom,rgba(255,255,255,0.04),transparent_30%,rgba(255,255,255,0.02))]"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 backdrop-blur border-b border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-4">
+        <a href="#" class="font-semibold tracking-tight">
+          <span class="opacity-80">{course.brand}</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-5 text-sm text-white/75">
+          {nav.map((item) => (
+            <a class="hover:text-white transition" href={item.href}>{item.label}</a>
+          ))}
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href={course.formUrl} target="_blank" class="hidden sm:inline-flex rounded-xl px-4 py-2 text-sm font-semibold border border-white/15 hover:bg-white/5 transition">
+            Completar formulario
+          </a>
+          <a href="#precio" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition">
+            Inscribirme
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="mx-auto max-w-6xl px-4 pt-14 pb-10">
+        <div class="grid lg:grid-cols-2 gap-10 items-start">
+          <div>
+            <p class="text-white/70 text-sm mb-3">
+              {course.brand} · Online
+            </p>
+            <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
+              {course.title}
+            </h1>
+            <p class="mt-4 text-white/75 text-lg leading-relaxed">
+              {course.subtitle}
+            </p>
+            <p class="mt-3 text-white/60">
+              {course.note}
+            </p>
+
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="#precio" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition">
+                Quiero inscribirme ahora
+              </a>
+              <a href={course.formUrl} target="_blank" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition">
+                Completar formulario (1 min)
+              </a>
+            </div>
+
+            <div class="mt-6 text-sm text-white/55">
+              * Recomendado: completá el formulario para que te orientemos mejor según tu nivel.
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h2 class="text-lg font-semibold">Lo que te llevás</h2>
+            <ul class="mt-4 space-y-3 text-white/75">
+              {sections.learn.slice(0, 5).map((t) => (
+                <li class="flex gap-3">
+                  <span class="mt-1 inline-block size-2 rounded-full bg-white"></span>
+                  <span>{t}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div class="mt-6 border-t border-white/10 pt-5 flex items-center justify-between gap-4">
+              <div>
+                <div class="text-white/60 text-sm">{course.priceLabel}</div>
+                <div class="text-2xl font-semibold">{course.price}</div>
+              </div>
+              <a href="#precio" class="inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition">
+                Ver precio
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pain -->
+      <section class="mx-auto max-w-6xl px-4 py-10">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+          <h2 class="text-2xl font-semibold">¿Te pasa alguna de estas?</h2>
+          <div class="mt-5 grid md:grid-cols-2 gap-4">
+            {sections.pain.map((item) => (
+              <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
+                {item}
+              </div>
+            ))}
+          </div>
+          <p class="mt-5 text-white/70">
+            Este curso está pensado para destrabar eso. Sin humo, con criterio y pasos claros.
+          </p>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="mx-auto max-w-6xl px-4 py-10">
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+            <h2 class="text-2xl font-semibold">¿Qué vas a aprender?</h2>
+            <p class="mt-3 text-white/75 leading-relaxed">
+              Un curso online diseñado para ayudarte a ordenar conceptos, corregir errores comunes y ganar seguridad real en tu trabajo.
+            </p>
+            <ul class="mt-5 space-y-3 text-white/75">
+              {sections.learn.map((t) => (
+                <li class="flex gap-3">
+                  <span class="mt-1 inline-block size-2 rounded-full bg-white"></span>
+                  <span>{t}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div id="para-quien" class="rounded-2xl border border-white/10 bg-white/5 p-7">
+            <h2 class="text-2xl font-semibold">¿Para quién es?</h2>
+
+            <div class="mt-5 grid sm:grid-cols-2 gap-5">
+              <div class="rounded-xl border border-white/10 bg-black/30 p-5">
+                <h3 class="font-semibold">✔️ Es para vos si</h3>
+                <ul class="mt-3 space-y-2 text-white/75 text-sm">
+                  {sections.forYou.map((t) => <li>• {t}</li>)}
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-white/10 bg-black/30 p-5">
+                <h3 class="font-semibold">❌ No es para vos si</h3>
+                <ul class="mt-3 space-y-2 text-white/75 text-sm">
+                  {sections.notForYou.map((t) => <li>• {t}</li>)}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Includes -->
+      <section id="incluye" class="mx-auto max-w-6xl px-4 py-10">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+          <h2 class="text-2xl font-semibold">El curso incluye</h2>
+          <div class="mt-5 grid md:grid-cols-2 gap-4">
+            {sections.includes.map((item) => (
+              <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Price / CTA -->
+      <section id="precio" class="mx-auto max-w-6xl px-4 py-12">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-8">
+          <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div>
+              <h2 class="text-3xl font-semibold">Inscripción</h2>
+              <p class="mt-2 text-white/75">
+                {course.priceLabel}. Comprás y empezás.
+              </p>
+
+              <div class="mt-5 flex items-baseline gap-3">
+                <div class="text-4xl font-semibold">{course.price}</div>
+                <div class="text-sm text-white/60">precio final</div>
+              </div>
+
+              <p class="mt-4 text-sm text-white/60">
+                Al pagar, recibís el acceso al curso y el ingreso al grupo privado de WhatsApp.
+              </p>
+            </div>
+
+            <div class="w-full lg:w-[360px] rounded-2xl border border-white/10 bg-black/30 p-6">
+              <div class="text-sm text-white/60">Paso 1</div>
+              <div class="mt-1 font-semibold">Pagá el curso</div>
+
+              <a
+                href={course.mpPayUrl}
+                class="mt-4 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
+                rel="noopener"
+                target="_blank"
+              >
+                Pagar y acceder
+              </a>
+
+              <div class="mt-3 text-xs text-white/55">
+                Se abre Mercado Pago en una pestaña nueva.
+              </div>
+
+              <div class="mt-5 border-t border-white/10 pt-4">
+                <div class="text-sm text-white/60">Antes (opcional)</div>
+                <a
+                  href={course.formUrl}
+                  class="mt-2 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition"
+                  rel="noopener"
+                  target="_blank"
+                >
+                  Completar formulario (1 min)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Steps -->
+      <section id="como-sigue" class="mx-auto max-w-6xl px-4 pb-14">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+          <h2 class="text-2xl font-semibold">¿Cómo sigue?</h2>
+          <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+            {sections.steps.map((s, idx) => (
+              <div class="rounded-xl border border-white/10 bg-black/30 p-5">
+                <div class="text-xs text-white/60">Paso {idx + 1}</div>
+                <div class="mt-1 font-semibold">{s.title}</div>
+                <p class="mt-2 text-sm text-white/75">{s.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href={course.mpPayUrl} target="_blank" rel="noopener"
+              class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition">
+              Pagar ahora
+            </a>
+
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="border-t border-white/10">
+        <div class="mx-auto max-w-6xl px-4 py-10 text-sm text-white/60 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div>
+            © {new Date().getFullYear()} {course.brand}. Todos los derechos reservados.
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
+
 </Layout>
