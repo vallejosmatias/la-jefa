@@ -1,336 +1,392 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
 const course = {
   brand: "La Jefa",
-  title: "Curso Online de Micropigmentación",
+  lab: "THE JEFA LAB",
+  title: "Microblading · RESET 2026",
   subtitle:
-    "Para profesionales que sienten que saben, pero están trabadas y quieren avanzar con seguridad real.",
-  note: "Formación práctica, clara y aplicada a casos reales.",
-  // Links (cambiá por los tuyos)
-  formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSe1QT3d4PytpHtsCuBorjDq3hVPHJUvrMvoDVYpKD-drdq58A/viewform?usp=publish-editor",
-  mpPayUrl: "https://link.mercadopago.com.ar/TU_PAGO",
-  whatsappGroupUrl: "https://chat.whatsapp.com/FqASqcODMgu0A7RZWkReLc", // opcional: si querés mostrarlo post-pago, no lo muestres acá
-  // Precio (texto)
-  priceLabel: "Pago único – Acceso inmediato",
+    "No es un curso tradicional. Es una actualización profunda de la técnica, del criterio y de la forma de trabajar el microblading hoy.",
+  note:
+    "Se trata de criterio, piel, profundidad, diseño y decisiones correctas. Todo explicado sin romanticismo, con base real y experiencia en pieles reales.",
+
+  // Links
+  formUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLSe1QT3d4PytpHtsCuBorjDq3hVPHJUvrMvoDVYpKD-drdq58A/viewform?usp=publish-editor",
+  mpPayUrl: "https://mpago.li/1adzmaz",
+
+  // OJO: no lo muestres en la landing si querés control. Ideal: mostrarlo SOLO en /gracias
+  whatsappGroupUrl: "https://chat.whatsapp.com/FqASqcODMgu0A7RZWkReLc",
+
+  // Precio
+  priceLabel: "Inversión (pago único)",
   price: "$50.000 ARS",
+  priceNote:
+    "Valor simbólico por única vez, pensado para generar consciencia y acceso real.",
 };
 
 const sections = {
+  painTitle: "Está pensado para quienes sienten que:",
   pain: [
-    "Sentís que sabés la técnica, pero los resultados no te convencen",
-    "Dudás antes de trabajar con clientas reales",
-    "Te cuesta lograr buena retención o simetría",
-    "Hiciste cursos, pero igual sentís que algo no termina de cerrar",
-    "Estás estancada y no sabés cuál es el siguiente paso",
+    "Ya saben la técnica, pero no logran los resultados que buscan",
+    "Algo no termina de cerrar en sus cicatrizados",
+    "Necesitan orden, claridad y realismo (no más información suelta)",
   ],
-  learn: [
-    "Fundamentos técnicos explicados de forma clara",
-    "Corrección de errores frecuentes",
-    "Criterio profesional para tomar decisiones",
-    "Enfoque práctico y real",
-    "Acompañamiento dentro de la comunidad",
+
+  about:
+    "En este RESET vas a desarmar lo aprendido, entender por qué pasan ciertas cosas y volver a construir tu técnica con una mirada actual, consciente y realista, alineada al microblading 2026.",
+
+  resetWorkTitle: "🧬 ¿Qué vas a trabajar en el RESET?",
+  resetWork: [
+    "Fundamentos actuales del microblading (lo que sigue funcionando y lo que no)",
+    "Criterio de trazo: cuándo, cómo y por qué",
+    "Profundidad real y su impacto en el cicatrizado",
+    "Errores más comunes en iniciales, intermedias y avanzadas",
+    "Cómo entrenar para mejorar (y no repetir lo mismo)",
+    "Bloqueos técnicos y mentales que frenan resultados",
+    "Preparación para dar el salto a técnicas más avanzadas",
   ],
+
+  forWhoTitle: "🖤 ¿Para quién está destinado?",
   forYou: [
-    "Ya estás en el mundo de la micropigmentación",
-    "Te sentís trabada o insegura",
-    "Querés mejorar resultados (no acumular teoría)",
-    "Buscás claridad y criterio profesional",
+    "Personas que nunca trabajaron en modelos, pero ya tienen base de diseño de cejas",
+    "Artistas iniciantes que sienten inseguridad o confusión",
+    "Profesionales intermedias que no están conformes con sus resultados",
+    "Artistas avanzadas que quieren actualizar criterio y técnica",
+    "Personas que ya hicieron microblading y quieren reordenar todo",
+    "Quienes desean mejorar antes de pasar a técnicas más complejas",
   ],
-  notForYou: [
-    "Buscás un curso rápido sin práctica",
-    "No estás dispuesta a revisar y corregir tu forma de trabajar",
+
+  modalityTitle: "Modalidad",
+  modality: [
+    "Curso EN VIVO",
+    "Teoría + práctica guiada",
+    "Sorteos, sorpresas y regalos",
+    "Espacio de preguntas reales",
+    "No queda grabado",
+    "Es una experiencia única, no repetible",
   ],
-  includes: [
-    "Acceso completo al curso online",
-    "Material de apoyo",
-    "Acceso a grupo privado de WhatsApp",
-    "Espacio para consultas y acompañamiento",
-    "Actualizaciones futuras del curso",
-  ],
+
   steps: [
     { title: "Pagás el curso", desc: "Con Mercado Pago (pago único)." },
-    { title: "Accedés al contenido", desc: "Te llega el acceso con las instrucciones." },
-    { title: "Te sumás al grupo", desc: "Entrás al WhatsApp privado del curso." },
-    { title: "Empezás", desc: "Arrancás con guía + comunidad La Jefa." },
+    { title: "Recibís las instrucciones", desc: "Confirmación + detalles del acceso." },
+    { title: "Ingresás al grupo exclusivo", desc: "Grupo del curso Microblading · RESET 2026." },
+    { title: "Asistís EN VIVO", desc: "Teoría + práctica guiada en la fecha del curso." },
+  ],
+
+  finalMessageTitle: "🖤 Mensaje final (clave)",
+  finalMessage: [
+    "Si sentís que sabés, pero algo no te sale",
+    "Si tus resultados no representan lo que querés mostrar",
+    "Si querés dejar de improvisar y empezar a decidir con criterio",
+    "Este RESET es para vos.",
   ],
 };
 
 const nav = [
+  { label: "El RESET", href: "#reset" },
   { label: "¿Para quién?", href: "#para-quien" },
-  { label: "Incluye", href: "#incluye" },
-  { label: "Precio", href: "#precio" },
+  { label: "Modalidad", href: "#modalidad" },
+  { label: "Inversión", href: "#precio" },
   { label: "Cómo sigue", href: "#como-sigue" },
 ];
-
-const PrimaryBtn = ({ href, label }: { href: string; label: string }) => `
-  <a href="${href}" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold
-    bg-white text-black hover:opacity-90 transition focus:outline-none focus:ring-2 focus:ring-white/60">
-    ${label}
-  </a>
-`;
-
-const GhostBtn = ({ href, label }: { href: string; label: string }) => `
-  <a href="${href}" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold
-    border border-white/20 hover:bg-white/5 transition focus:outline-none focus:ring-2 focus:ring-white/30">
-    ${label}
-  </a>
-`;
 ---
 ---
 
 <Layout>
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{course.title} · {course.brand}</title>
-    <meta name="description" content={`${course.subtitle}`} />
-  </head>
+  <html lang="es">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>{course.title} · {course.lab}</title>
+      <meta name="description" content={course.subtitle} />
+    </head>
 
-  <body class="min-h-screen bg-black text-white antialiased">
-    <!-- BG -->
-    <div aria-hidden="true" class="fixed inset-0 -z-10">
-      <div class="absolute inset-0 opacity-80 bg-[radial-gradient(900px_500px_at_20%_10%,rgba(255,255,255,0.10),transparent_55%),radial-gradient(900px_500px_at_80%_30%,rgba(255,255,255,0.06),transparent_55%),radial-gradient(900px_500px_at_60%_90%,rgba(255,255,255,0.08),transparent_55%)]"></div>
-      <div class="absolute inset-0 opacity-30 bg-[linear-gradient(to_bottom,rgba(255,255,255,0.04),transparent_30%,rgba(255,255,255,0.02))]"></div>
-    </div>
-
-    <!-- Header -->
-    <header class="sticky top-0 z-50 backdrop-blur border-b border-white/10">
-      <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-4">
-        <a href="#" class="font-semibold tracking-tight">
-          <span class="opacity-80">{course.brand}</span>
-        </a>
-
-        <nav class="hidden md:flex items-center gap-5 text-sm text-white/75">
-          {nav.map((item) => (
-            <a class="hover:text-white transition" href={item.href}>{item.label}</a>
-          ))}
-        </nav>
-
-        <div class="flex items-center gap-2">
-          <a href={course.formUrl} target="_blank" class="hidden sm:inline-flex rounded-xl px-4 py-2 text-sm font-semibold border border-white/15 hover:bg-white/5 transition">
-            Completar formulario
-          </a>
-          <a href="#precio" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition">
-            Inscribirme
-          </a>
-        </div>
+    <body class="min-h-screen bg-black text-white antialiased">
+      <!-- BG -->
+      <div aria-hidden="true" class="fixed inset-0 -z-10">
+        <div
+          class="absolute inset-0 opacity-80 bg-[radial-gradient(900px_500px_at_20%_10%,rgba(255,255,255,0.10),transparent_55%),radial-gradient(900px_500px_at_80%_30%,rgba(255,255,255,0.06),transparent_55%),radial-gradient(900px_500px_at_60%_90%,rgba(255,255,255,0.08),transparent_55%)]"
+        ></div>
+        <div
+          class="absolute inset-0 opacity-30 bg-[linear-gradient(to_bottom,rgba(255,255,255,0.04),transparent_30%,rgba(255,255,255,0.02))]"
+        ></div>
       </div>
-    </header>
 
-    <!-- Hero -->
-    <main>
-      <section class="mx-auto max-w-6xl px-4 pt-14 pb-10">
-        <div class="grid lg:grid-cols-2 gap-10 items-start">
-          <div>
-            <p class="text-white/70 text-sm mb-3">
-              {course.brand} · Online
-            </p>
-            <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
-              {course.title}
-            </h1>
-            <p class="mt-4 text-white/75 text-lg leading-relaxed">
-              {course.subtitle}
-            </p>
-            <p class="mt-3 text-white/60">
-              {course.note}
-            </p>
+      <!-- Header -->
+      <header class="sticky top-0 z-50 backdrop-blur border-b border-white/10">
+        <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-4">
+          <a href="#" class="font-semibold tracking-tight">
+            <span class="opacity-80">{course.brand}</span>
+          </a>
 
-            <div class="mt-7 flex flex-wrap gap-3">
-              <a href="#precio" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition">
-                Quiero inscribirme ahora
-              </a>
-              <a href={course.formUrl} target="_blank" class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition">
-                Completar formulario (1 min)
-              </a>
-            </div>
-
-            <div class="mt-6 text-sm text-white/55">
-              * Recomendado: completá el formulario para que te orientemos mejor según tu nivel.
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
-            <h2 class="text-lg font-semibold">Lo que te llevás</h2>
-            <ul class="mt-4 space-y-3 text-white/75">
-              {sections.learn.slice(0, 5).map((t) => (
-                <li class="flex gap-3">
-                  <span class="mt-1 inline-block size-2 rounded-full bg-white"></span>
-                  <span>{t}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div class="mt-6 border-t border-white/10 pt-5 flex items-center justify-between gap-4">
-              <div>
-                <div class="text-white/60 text-sm">{course.priceLabel}</div>
-                <div class="text-2xl font-semibold">{course.price}</div>
-              </div>
-              <a href="#precio" class="inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition">
-                Ver
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Pain -->
-      <section class="mx-auto max-w-6xl px-4 py-10">
-        <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-          <h2 class="text-2xl font-semibold">¿Te pasa alguna de estas?</h2>
-          <div class="mt-5 grid md:grid-cols-2 gap-4">
-            {sections.pain.map((item) => (
-              <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
-                {item}
-              </div>
+          <nav class="hidden md:flex items-center gap-5 text-sm text-white/75">
+            {nav.map((item) => (
+              <a class="hover:text-white transition" href={item.href}>{item.label}</a>
             ))}
-          </div>
-          <p class="mt-5 text-white/70">
-            Este curso está pensado para destrabar eso. Sin humo, con criterio y pasos claros.
-          </p>
-        </div>
-      </section>
+          </nav>
 
-      <!-- About -->
-      <section class="mx-auto max-w-6xl px-4 py-10">
-        <div class="grid lg:grid-cols-2 gap-8">
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-            <h2 class="text-2xl font-semibold">¿Qué vas a aprender?</h2>
-            <p class="mt-3 text-white/75 leading-relaxed">
-              Un curso online diseñado para ayudarte a ordenar conceptos, corregir errores comunes y ganar seguridad real en tu trabajo.
-            </p>
-            <ul class="mt-5 space-y-3 text-white/75">
-              {sections.learn.map((t) => (
-                <li class="flex gap-3">
-                  <span class="mt-1 inline-block size-2 rounded-full bg-white"></span>
-                  <span>{t}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div id="para-quien" class="rounded-2xl border border-white/10 bg-white/5 p-7">
-            <h2 class="text-2xl font-semibold">¿Para quién es?</h2>
-
-            <div class="mt-5 grid sm:grid-cols-2 gap-5">
-              <div class="rounded-xl border border-white/10 bg-black/30 p-5">
-                <h3 class="font-semibold">✔️ Es para vos si</h3>
-                <ul class="mt-3 space-y-2 text-white/75 text-sm">
-                  {sections.forYou.map((t) => <li>• {t}</li>)}
-                </ul>
-              </div>
-
-              <div class="rounded-xl border border-white/10 bg-black/30 p-5">
-                <h3 class="font-semibold">❌ No es para vos si</h3>
-                <ul class="mt-3 space-y-2 text-white/75 text-sm">
-                  {sections.notForYou.map((t) => <li>• {t}</li>)}
-                </ul>
-              </div>
-            </div>
+          <div class="flex items-center gap-2">
+            <a
+              href={course.formUrl}
+              target="_blank"
+              rel="noopener"
+              class="hidden sm:inline-flex rounded-xl px-4 py-2 text-sm font-semibold border border-white/15 hover:bg-white/5 transition"
+            >
+              Diagnóstico (1 min)
+            </a>
+            <a
+              href="#precio"
+              class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition"
+            >
+              Comprar
+            </a>
           </div>
         </div>
-      </section>
+      </header>
 
-      <!-- Includes -->
-      <section id="incluye" class="mx-auto max-w-6xl px-4 py-10">
-        <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-          <h2 class="text-2xl font-semibold">El curso incluye</h2>
-          <div class="mt-5 grid md:grid-cols-2 gap-4">
-            {sections.includes.map((item) => (
-              <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
-                {item}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <!-- Price / CTA -->
-      <section id="precio" class="mx-auto max-w-6xl px-4 py-12">
-        <div class="rounded-2xl border border-white/10 bg-white/5 p-8">
-          <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+      <main>
+        <!-- Hero -->
+        <section class="mx-auto max-w-6xl px-4 pt-14 pb-10">
+          <div class="grid lg:grid-cols-2 gap-10 items-start">
             <div>
-              <h2 class="text-3xl font-semibold">Inscripción</h2>
-              <p class="mt-2 text-white/75">
-                {course.priceLabel}. Comprás y empezás.
+              <p class="text-white/70 text-sm mb-3">
+                MICROBLADING · RESET 2026 <span class="opacity-40">—</span> By {course.lab}
               </p>
 
-              <div class="mt-5 flex items-baseline gap-3">
-                <div class="text-4xl font-semibold">{course.price}</div>
-                <div class="text-sm text-white/60">precio final</div>
-              </div>
+              <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
+                {course.title}
+              </h1>
 
-              <p class="mt-4 text-sm text-white/60">
-                Al pagar, recibís el acceso al curso y el ingreso al grupo privado de WhatsApp.
+              <p class="mt-4 text-white/75 text-lg leading-relaxed">
+                {course.subtitle}
               </p>
-            </div>
 
-            <div class="w-full lg:w-[360px] rounded-2xl border border-white/10 bg-black/30 p-6">
-              <div class="text-sm text-white/60">Paso 1</div>
-              <div class="mt-1 font-semibold">Pagá el curso</div>
+              <p class="mt-3 text-white/60">
+                {course.note}
+              </p>
 
-              <a
-                href={course.mpPayUrl}
-                class="mt-4 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
-                rel="noopener"
-                target="_blank"
-              >
-                Pagar y acceder
-              </a>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a
+                  href="#precio"
+                  class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
+                >
+                  Quiero mi lugar
+                </a>
 
-              <div class="mt-3 text-xs text-white/55">
-                Se abre Mercado Pago en una pestaña nueva.
-              </div>
-
-              <div class="mt-5 border-t border-white/10 pt-4">
-                <div class="text-sm text-white/60">Antes (opcional)</div>
                 <a
                   href={course.formUrl}
-                  class="mt-2 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition"
-                  rel="noopener"
                   target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition"
                 >
-                  Completar formulario (1 min)
+                  Hacer diagnóstico (opcional)
+                </a>
+              </div>
+
+              <div class="mt-6 text-sm text-white/55">
+                * El diagnóstico es solo para entender en qué punto estás. Si querés, podés comprar directo.
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h2 class="text-lg font-semibold">Qué es este RESET</h2>
+              <p class="mt-3 text-white/75 leading-relaxed">
+                {sections.about}
+              </p>
+
+              <div class="mt-6 border-t border-white/10 pt-5 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-white/60 text-sm">{course.priceLabel}</div>
+                  <div class="text-2xl font-semibold">{course.price}</div>
+                </div>
+                <a
+                  href="#precio"
+                  class="inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition"
+                >
+                  Ver inversión
                 </a>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Steps -->
-      <section id="como-sigue" class="mx-auto max-w-6xl px-4 pb-14">
-        <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-          <h2 class="text-2xl font-semibold">¿Cómo sigue?</h2>
-          <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {sections.steps.map((s, idx) => (
-              <div class="rounded-xl border border-white/10 bg-black/30 p-5">
-                <div class="text-xs text-white/60">Paso {idx + 1}</div>
-                <div class="mt-1 font-semibold">{s.title}</div>
-                <p class="mt-2 text-sm text-white/75">{s.desc}</p>
+        <!-- Pain -->
+        <section class="mx-auto max-w-6xl px-4 py-10">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+            <h2 class="text-2xl font-semibold">{sections.painTitle}</h2>
+            <div class="mt-5 grid md:grid-cols-2 gap-4">
+              {sections.pain.map((item) => (
+                <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
+                  {item}
+                </div>
+              ))}
+            </div>
+            <p class="mt-5 text-white/70">
+              No se trata solo de hacer trazos. Se trata de decidir bien.
+            </p>
+          </div>
+        </section>
+
+        <!-- RESET content -->
+        <section id="reset" class="mx-auto max-w-6xl px-4 py-10">
+          <div class="grid lg:grid-cols-2 gap-8">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+              <h2 class="text-2xl font-semibold">{sections.resetWorkTitle}</h2>
+              <ul class="mt-5 space-y-3 text-white/75">
+                {sections.resetWork.map((t) => (
+                  <li class="flex gap-3">
+                    <span class="mt-1 inline-block size-2 rounded-full bg-white"></span>
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-5 text-white/60 text-sm">
+                Todo explicado sin romanticismo, con base real y experiencia en pieles reales.
+              </p>
+            </div>
+
+            <div id="para-quien" class="rounded-2xl border border-white/10 bg-white/5 p-7">
+              <h2 class="text-2xl font-semibold">{sections.forWhoTitle}</h2>
+              <ul class="mt-5 space-y-2 text-white/75 text-sm">
+                {sections.forYou.map((t) => <li>• {t}</li>)}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Modality -->
+        <section id="modalidad" class="mx-auto max-w-6xl px-4 py-10">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+            <h2 class="text-2xl font-semibold">{sections.modalityTitle}</h2>
+            <div class="mt-5 grid md:grid-cols-2 gap-4">
+              {sections.modality.map((item) => (
+                <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <!-- Price / CTA -->
+        <section id="precio" class="mx-auto max-w-6xl px-4 py-12">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-8">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+              <div>
+                <h2 class="text-3xl font-semibold">🖤 Inversión</h2>
+                <p class="mt-2 text-white/75">
+                  Pago único. Curso EN VIVO (no queda grabado).
+                </p>
+
+                <div class="mt-5 flex items-baseline gap-3">
+                  <div class="text-4xl font-semibold">{course.price}</div>
+                  <div class="text-sm text-white/60">precio final</div>
+                </div>
+
+                <p class="mt-3 text-white/60 text-sm">
+                  {course.priceNote}
+                </p>
+
+                <p class="mt-4 text-sm text-white/60">
+                  Al pagar, ingresás al grupo exclusivo del curso <span class="text-white/80">Microblading · RESET 2026</span>.
+                </p>
               </div>
-            ))}
+
+              <div class="w-full lg:w-[360px] rounded-2xl border border-white/10 bg-black/30 p-6">
+                <div class="text-sm text-white/60">Paso 1</div>
+                <div class="mt-1 font-semibold">Comprá tu lugar</div>
+
+                <a
+                  href={course.mpPayUrl}
+                  class="mt-4 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
+                  rel="noopener"
+                  target="_blank"
+                >
+                  Pagar con Mercado Pago
+                </a>
+
+                <div class="mt-3 text-xs text-white/55">
+                  Se abre Mercado Pago en una pestaña nueva.
+                </div>
+
+                <div class="mt-5 border-t border-white/10 pt-4">
+                  <div class="text-sm text-white/60">Opcional</div>
+                  <a
+                    href={course.formUrl}
+                    class="mt-2 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition"
+                    rel="noopener"
+                    target="_blank"
+                  >
+                    Completar diagnóstico (1 min)
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
+        </section>
 
-          <div class="mt-7 flex flex-wrap gap-3">
-            <a href={course.mpPayUrl} target="_blank" rel="noopener"
-              class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition">
-              Pagar ahora
-            </a>
+        <!-- Steps -->
+        <section id="como-sigue" class="mx-auto max-w-6xl px-4 pb-14">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+            <h2 class="text-2xl font-semibold">¿Cómo sigue?</h2>
+            <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+              {sections.steps.map((s, idx) => (
+                <div class="rounded-xl border border-white/10 bg-black/30 p-5">
+                  <div class="text-xs text-white/60">Paso {idx + 1}</div>
+                  <div class="mt-1 font-semibold">{s.title}</div>
+                  <p class="mt-2 text-sm text-white/75">{s.desc}</p>
+                </div>
+              ))}
+            </div>
 
-        </div>
-      </section>
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a
+                href={course.mpPayUrl}
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
+              >
+                Pagar ahora
+              </a>
+            </div>
 
-      <!-- Footer -->
-      <footer class="border-t border-white/10">
-        <div class="mx-auto max-w-6xl px-4 py-10 text-sm text-white/60 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-          <div>
-            © {new Date().getFullYear()} {course.brand}. Todos los derechos reservados.
+           
           </div>
-        </div>
-      </footer>
-    </main>
-  </body>
-</html>
+        </section>
 
+        <!-- Final message -->
+        <section class="mx-auto max-w-6xl px-4 pb-16">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
+            <h2 class="text-2xl font-semibold">{sections.finalMessageTitle}</h2>
+            <div class="mt-5 grid md:grid-cols-2 gap-4">
+              {sections.finalMessage.map((line) => (
+                <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/80">
+                  {line}
+                </div>
+              ))}
+            </div>
+
+            <div class="mt-7">
+              <a
+                href="#precio"
+                class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
+              >
+                Sí, quiero el RESET
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-white/10">
+          <div class="mx-auto max-w-6xl px-4 py-10 text-sm text-white/60 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div>
+              © {new Date().getFullYear()} {course.brand}. Todos los derechos reservados.
+            </div>
+          </div>
+        </footer>
+      </main>
+    </body>
+  </html>
 </Layout>
