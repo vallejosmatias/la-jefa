@@ -1,95 +1,143 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-const course = {
-  brand: "La Jefa",
-  lab: "THE JEFA LAB",
-  title: "Microblading · RESET 2026",
-  subtitle:
-    "No es un curso tradicional. Es una actualización profunda de la técnica, del criterio y de la forma de trabajar el microblading hoy.",
-  note:
-    "Se trata de criterio, piel, profundidad, diseño y decisiones correctas. Todo explicado sin romanticismo, con base real y experiencia en pieles reales.",
-
-  // Links
-  formUrl:
-    "https://docs.google.com/forms/d/e/1FAIpQLSe1QT3d4PytpHtsCuBorjDq3hVPHJUvrMvoDVYpKD-drdq58A/viewform?usp=publish-editor",
-  mpPayUrl: "https://mpago.li/1adzmaz",
-
-  // OJO: no lo muestres en la landing si querés control. Ideal: mostrarlo SOLO en /gracias
-  whatsappGroupUrl: "https://chat.whatsapp.com/FqASqcODMgu0A7RZWkReLc",
-
-  // Precio
-  priceLabel: "Inversión (pago único)",
-  price: "$50.000 ARS",
-  priceNote:
-    "Valor simbólico por única vez, pensado para generar consciencia y acceso real.",
-};
-
-const sections = {
-  painTitle: "Está pensado para quienes sienten que:",
-  pain: [
-    "Ya saben la técnica, pero no logran los resultados que buscan",
-    "Algo no termina de cerrar en sus cicatrizados",
-    "Necesitan orden, claridad y realismo (no más información suelta)",
-  ],
-
-  about:
-    "En este RESET vas a desarmar lo aprendido, entender por qué pasan ciertas cosas y volver a construir tu técnica con una mirada actual, consciente y realista, alineada al microblading 2026.",
-
-  resetWorkTitle: "🧬 ¿Qué vas a trabajar en el RESET?",
-  resetWork: [
-    "Fundamentos actuales del microblading (lo que sigue funcionando y lo que no)",
-    "Criterio de trazo: cuándo, cómo y por qué",
-    "Profundidad real y su impacto en el cicatrizado",
-    "Errores más comunes en iniciales, intermedias y avanzadas",
-    "Cómo entrenar para mejorar (y no repetir lo mismo)",
-    "Bloqueos técnicos y mentales que frenan resultados",
-    "Preparación para dar el salto a técnicas más avanzadas",
-  ],
-
-  forWhoTitle: "🖤 ¿Para quién está destinado?",
-  forYou: [
-    "Personas que nunca trabajaron en modelos, pero ya tienen base de diseño de cejas",
-    "Artistas iniciantes que sienten inseguridad o confusión",
-    "Profesionales intermedias que no están conformes con sus resultados",
-    "Artistas avanzadas que quieren actualizar criterio y técnica",
-    "Personas que ya hicieron microblading y quieren reordenar todo",
-    "Quienes desean mejorar antes de pasar a técnicas más complejas",
-  ],
-
-  modalityTitle: "Modalidad",
-  modality: [
-    "Curso EN VIVO",
-    "Teoría + práctica guiada",
-    "Sorteos, sorpresas y regalos",
-    "Espacio de preguntas reales",
-    "No queda grabado",
-    "Es una experiencia única, no repetible",
-  ],
-
-  steps: [
-    { title: "Pagás el curso", desc: "Con Mercado Pago (pago único)." },
-    { title: "Recibís las instrucciones", desc: "Confirmación + detalles del acceso." },
-    { title: "Ingresás al grupo exclusivo", desc: "Grupo del curso Microblading · RESET 2026." },
-    { title: "Asistís EN VIVO", desc: "Teoría + práctica guiada en la fecha del curso." },
-  ],
-
-  finalMessage: [
-    "Si sentís que sabés, pero algo no te sale",
-    "Si tus resultados no representan lo que querés mostrar",
-    "Si querés dejar de improvisar y empezar a decidir con criterio",
-    "Este RESET es para vos.",
-  ],
+const site = {
+  brand: 'La Jefa Studio',
+  founder: 'Liz Sánchez',
+  role: 'Advanced Artist & PMU Educator',
+  whatsappUrl: 'https://wa.me/549XXXXXXXXXX',
+  instagramUrl: 'https://www.instagram.com/XXXXXXXXXX',
 };
 
 const nav = [
-  { label: "El RESET", href: "#reset" },
-  { label: "¿Para quién?", href: "#para-quien" },
-  { label: "Modalidad", href: "#modalidad" },
-  { label: "Inversión", href: "#precio" },
-  { label: "Cómo sigue", href: "#como-sigue" },
+  { label: 'Inicio', href: '#inicio' },
+  { label: 'Liz Sánchez', href: '#liz' },
+  { label: 'Técnicas', href: '#tecnicas' },
+  { label: 'Mantenimientos', href: '#mantenimientos' },
+  { label: 'Cejas', href: '#cejas' },
+  { label: 'Pagos', href: '#pagos' },
+  { label: 'Políticas', href: '#politicas' },
 ];
----
+
+const pmuServices = [
+  {
+    name: 'ADHOC Brows',
+    tag: 'Bestseller',
+    subtitle: 'La técnica estrella para cejas hiperrealistas.',
+    description:
+      'Nuestra técnica más avanzada y solicitada. Se basa en el hiperrealismo pelo a pelo para lograr un efecto extremadamente natural, con detalles similares a una ceja real.',
+    ideal:
+      'Ideal para reconstruir cejas con alopecias, pieles sensibles, pieles maduras o personas que buscan un resultado delicado, realista y personalizado.',
+    duration: '1 año y medio a 2 años máximo',
+    image: '/images/adhoc-brows.jpg',
+    prices: [
+      { session: 'Primera sesión', card: '310 USD', cash: '250 USD' },
+      { session: 'Segunda sesión', card: '200 USD', cash: '150 USD' },
+    ],
+  },
+  {
+    name: 'Ombré Brows',
+    tag: 'La favorita',
+    subtitle: 'Efecto polvo, definición y profundidad.',
+    description:
+      'Técnica de sombreado con degradé natural, ideal para lograr cejas más definidas, prolijas y duraderas. Permite cubrir pequeños huecos, aportar estructura y mejorar la simetría de la ceja.',
+    ideal:
+      'Recomendada para pieles grasas, porosas, sensibles o para quienes buscan un resultado más marcado que el pelo a pelo, sin perder elegancia.',
+    duration: '1 año y medio a 2 años máximo',
+    image: '/images/ombre-brows.jpg',
+    prices: [
+      { session: 'Primera sesión', card: '250 USD', cash: '200 USD' },
+      { session: 'Segunda sesión', card: '180 USD', cash: '140 USD' },
+    ],
+  },
+  {
+    name: 'Blossom Lips',
+    tag: 'Labios',
+    subtitle: 'Color, neutralización y definición natural.',
+    description:
+      'Técnica indicada para corregir, neutralizar o crear nuevos tonos en labios oscuros, manchados, violáceos o despigmentados por zonas.',
+    ideal:
+      'También permite redefinir bordes desdibujados y aportar tonos más vivos, saludables y naturales como rosa, sandía, nude, coral o melocotón.',
+    duration: '2 a 3 años máximo',
+    image: '/images/blossom-lips.jpg',
+    prices: [
+      { session: 'Primera sesión', card: '250 USD', cash: '200 USD' },
+      { session: 'Segunda sesión', card: '180 USD', cash: '140 USD' },
+    ],
+  },
+  {
+    name: 'Delineado de ojos',
+    tag: 'Mirada',
+    subtitle: 'Realce sutil y elegante de la mirada.',
+    description:
+      'El delineado semipermanente es ideal para resaltar la mirada, definir los ojos y generar una línea de pestañas más tupida.',
+    ideal:
+      'Se trabaja de forma personalizada según la estructura del ojo, el tipo de piel y el efecto deseado.',
+    duration: null,
+    image: '/images/delineado-ojos.jpg',
+    prices: [
+      { session: 'Primera sesión', card: '310 USD', cash: '250 USD' },
+      { session: 'Segunda sesión', card: '200 USD', cash: '150 USD' },
+    ],
+  },
+];
+
+const maintenance = [
+  { name: 'ADHOC Brows', card: '250 USD', cash: '200 USD' },
+  { name: 'Ombré Brows', card: '200 USD', cash: '160 USD' },
+  { name: 'Blossom Lips', card: '200 USD', cash: '160 USD' },
+  { name: 'Delineado de ojos', card: '250 USD', cash: '200 USD' },
+];
+
+const browServices = [
+  {
+    name: 'Brow Laminado Nutritivo',
+    description:
+      'Tratamiento en tendencia que eleva, alinea y estructura las cejas, fijando los vellos en la dirección deseada para lograr un efecto de mayor densidad, simetría y orden.',
+    includes:
+      'Incluye diseño y perfilado + nutrición profunda con fórmula enriquecida con vitaminas, queratina, aceites naturales y péptidos.',
+    duration: '45 a 60 días',
+    ideal:
+      'Ideal para todo tipo de personas, especialmente quienes tienen cejas frágiles, finas o dañadas.',
+    benefits: [
+      'Repara el daño',
+      'Fortalece el folículo',
+      'Prolonga el resultado',
+      'Aporta brillo, suavidad y grosor',
+    ],
+    price: '$75.000',
+    cash: '$70.000',
+    deposit: '$20.000',
+  },
+  {
+    name: 'Diseño y perfilado de cejas',
+    description:
+      'Servicio ideal para ordenar, definir y limpiar la forma natural de la ceja respetando la estructura del rostro.',
+    includes: 'Incluye diseño personalizado y perfilado profesional.',
+    duration: null,
+    ideal: 'Ideal para mantener las cejas prolijas sin realizar laminado.',
+    benefits: ['Diseño personalizado', 'Orden visual', 'Mayor definición', 'Resultado natural'],
+    price: '$55.000',
+    cash: '$50.000',
+    deposit: '$10.000',
+  },
+];
+
+const paymentMethods = [
+  'Efectivo en pesos o dólares en el estudio.',
+  'Transferencia bancaria en pesos.',
+  'Tarjeta de débito.',
+  'Tarjeta de crédito en 1 cuota.',
+];
+
+const cancellationPolicies = [
+  'Al reservar un turno con La Jefa Studio, estás asumiendo un compromiso con el estudio y con la profesional a cargo del servicio.',
+  'Para reservar tu lugar, se requiere el pago de una seña.',
+  'Los turnos deben cancelarse o reprogramarse con un mínimo de 24 horas de anticipación.',
+  'Cumpliendo con el aviso previo, el turno podrá ser reprogramado para una próxima fecha disponible.',
+  'Los turnos pueden ser reprogramados una sola vez.',
+  'En caso de no asistir o cancelar fuera del plazo de 24 horas, se pierde el turno y la seña abonada, sin excepción.',
+];
 ---
 
 <Layout>
@@ -97,291 +145,389 @@ const nav = [
     <head>
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <title>{course.title} · {course.lab}</title>
-      <meta name="description" content={course.subtitle} />
+      <title>{site.brand} · Micropigmentación avanzada</title>
+      <meta
+        name="description"
+        content="La Jefa Studio por Liz Sánchez. Micropigmentación avanzada, cejas, labios, ojos, mantenimientos y brow laminado nutritivo."
+      />
     </head>
 
-    <body class="min-h-screen bg-black text-white antialiased">
-      <!-- BG -->
-      <div aria-hidden="true" class="fixed inset-0 -z-10">
-        <div
-          class="absolute inset-0 opacity-80 bg-[radial-gradient(900px_500px_at_20%_10%,rgba(255,255,255,0.10),transparent_55%),radial-gradient(900px_500px_at_80%_30%,rgba(255,255,255,0.06),transparent_55%),radial-gradient(900px_500px_at_60%_90%,rgba(255,255,255,0.08),transparent_55%)]"
-        ></div>
-        <div
-          class="absolute inset-0 opacity-30 bg-[linear-gradient(to_bottom,rgba(255,255,255,0.04),transparent_30%,rgba(255,255,255,0.02))]"
-        ></div>
+    <body class="min-h-screen bg-[#070707] text-[#f7f3ef] antialiased">
+      <div aria-hidden="true" class="fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_10%,rgba(122,24,53,0.35),transparent_35%),radial-gradient(circle_at_80%_20%,rgba(255,255,255,0.10),transparent_28%),radial-gradient(circle_at_50%_100%,rgba(122,24,53,0.22),transparent_40%)]"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.15),#070707_85%)]"></div>
+        <div class="absolute inset-0 opacity-[0.06] bg-[url('/images/noise.png')]"></div>
       </div>
 
-      <!-- Header -->
-      <header class="sticky top-0 z-50 backdrop-blur border-b border-white/10">
-        <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-4">
-          <a href="#" class="font-semibold tracking-tight">
-            <span class="opacity-80">{course.brand}</span>
+      <header class="sticky top-0 z-50 border-b border-white/10 bg-black/55 backdrop-blur-xl">
+        <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4">
+          <a href="#inicio" class="group">
+            <div class="text-sm uppercase tracking-[0.35em] text-white/60">La Jefa</div>
+            <div class="text-lg font-semibold tracking-tight">Studio</div>
           </a>
 
-          <nav class="hidden md:flex items-center gap-5 text-sm text-white/75">
+          <nav class="hidden items-center gap-6 text-sm text-white/65 lg:flex">
             {nav.map((item) => (
-              <a class="hover:text-white transition" href={item.href}>{item.label}</a>
+              <a href={item.href} class="transition hover:text-white">
+                {item.label}
+              </a>
             ))}
           </nav>
 
-          <div class="flex items-center gap-2">
-            <a
-              href={course.formUrl}
-              target="_blank"
-              rel="noopener"
-              class="hidden sm:inline-flex rounded-xl px-4 py-2 text-sm font-semibold border border-white/15 hover:bg-white/5 transition"
-            >
-              Revisar mi técnica actual
-            </a>
-            <a
-              href="#precio"
-              class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition"
-            >
-              Comprar
-            </a>
-          </div>
+          <a
+            href={site.whatsappUrl}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full bg-[#f7f3ef] px-5 py-2.5 text-sm font-semibold text-black transition hover:opacity-90"
+          >
+            Reservar turno
+          </a>
         </div>
       </header>
 
       <main>
-        <!-- Hero -->
-        <section class="mx-auto max-w-6xl px-4 pt-14 pb-10">
-          <div class="grid lg:grid-cols-2 gap-10 items-start">
-            <div>
-              <p class="text-white/70 text-sm mb-3">
-                MICROBLADING · RESET 2026 <span class="opacity-40">—</span> By {course.lab}
-              </p>
-
-              <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight">
-                {course.title}
-              </h1>
-
-              <p class="mt-4 text-white/75 text-lg leading-relaxed">
-                {course.subtitle}
-              </p>
-
-              <p class="mt-3 text-white/60">
-                {course.note}
-              </p>
-
-              <div class="mt-7 flex flex-wrap gap-3">
-                <a
-                  href="#precio"
-                  class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
-                >
-                  Quiero mi lugar
-                </a>
-
-                <a
-                  href={course.formUrl}
-                  target="_blank"
-                  rel="noopener"
-                  class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition"
-                >
-                 Revisar mi técnica actual (opcional)
-                </a>
-              </div>
-
-              <div class="mt-6 text-sm text-white/55">
-                * El formulario es solo para entender en qué punto estás. Si querés, podés comprar directo.
-              </div>
+        <section id="inicio" class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:pb-24 lg:pt-24">
+          <div>
+            <div class="mb-5 inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.28em] text-white/65">
+              Micropigmentación avanzada
             </div>
 
-            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h2 class="text-lg font-semibold">Qué es este RESET</h2>
-              <p class="mt-3 text-white/75 leading-relaxed">
-                {sections.about}
-              </p>
+            <h1 class="max-w-4xl text-5xl font-semibold leading-[0.95] tracking-[-0.05em] md:text-7xl">
+              La Jefa Studio
+            </h1>
 
-              <div class="mt-6 border-t border-white/10 pt-5 flex items-center justify-between gap-4">
-                <div>
-                  <div class="text-white/60 text-sm">{course.priceLabel}</div>
-                  <div class="text-2xl font-semibold">{course.price}</div>
-                </div>
-                <a
-                  href="#precio"
-                  class="inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-white text-black hover:opacity-90 transition"
-                >
-                  Ver inversión
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Pain -->
-        <section class="mx-auto max-w-6xl px-4 py-10">
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-            <h2 class="text-2xl font-semibold">{sections.painTitle}</h2>
-            <div class="mt-5 grid md:grid-cols-2 gap-4">
-              {sections.pain.map((item) => (
-                <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
-                  {item}
-                </div>
-              ))}
-            </div>
-            <p class="mt-5 text-white/70">
-              No se trata solo de hacer trazos. Se trata de decidir bien.
+            <p class="mt-6 max-w-2xl text-xl leading-relaxed text-white/72">
+              Micropigmentación avanzada, diseño de cejas y estética semipermanente con criterio profesional.
             </p>
-          </div>
-        </section>
 
-        <!-- RESET content -->
-        <section id="reset" class="mx-auto max-w-6xl px-4 py-10">
-          <div class="grid lg:grid-cols-2 gap-8">
-            <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-              <h2 class="text-2xl font-semibold">{sections.resetWorkTitle}</h2>
-              <ul class="mt-5 space-y-3 text-white/75">
-                {sections.resetWork.map((t) => (
-                  <li class="flex gap-3">
-                    <span class="mt-1 inline-block size-2 rounded-full bg-white"></span>
-                    <span>{t}</span>
-                  </li>
-                ))}
-              </ul>
-              <p class="mt-5 text-white/60 text-sm">
-                Todo explicado con base real y experiencia en pieles reales.
-              </p>
-            </div>
+            <p class="mt-5 max-w-2xl text-white/55">
+              Trabajamos cada rostro de manera personalizada, respetando la piel, la estructura facial y el resultado que cada clienta necesita.
+            </p>
 
-            <div id="para-quien" class="rounded-2xl border border-white/10 bg-white/5 p-7">
-              <h2 class="text-2xl font-semibold">{sections.forWhoTitle}</h2>
-              <ul class="mt-5 space-y-2 text-white/75 text-sm">
-                {sections.forYou.map((t) => <li>• {t}</li>)}
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <!-- Modality -->
-        <section id="modalidad" class="mx-auto max-w-6xl px-4 py-10">
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-            <h2 class="text-2xl font-semibold">{sections.modalityTitle}</h2>
-            <div class="mt-5 grid md:grid-cols-2 gap-4">
-              {sections.modality.map((item) => (
-                <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/75">
-                  {item}
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <!-- Price / CTA -->
-        <section id="precio" class="mx-auto max-w-6xl px-4 py-12">
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-8">
-            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
-              <div>
-                <h2 class="text-3xl font-semibold">🖤 Inversión</h2>
-                <p class="mt-2 text-white/75">
-                  Pago único. Curso EN VIVO (no queda grabado).
-                </p>
-
-                <div class="mt-5 flex items-baseline gap-3">
-                  <div class="text-4xl font-semibold">{course.price}</div>
-                  <div class="text-sm text-white/60">precio final</div>
-                </div>
-
-                <p class="mt-4 text-sm text-white/60">
-                  Al pagar, ingresás al grupo exclusivo del curso <span class="text-white/80">Microblading · RESET 2026</span>.
-                </p>
-              </div>
-
-              <div class="w-full lg:w-[360px] rounded-2xl border border-white/10 bg-black/30 p-6">
-                <div class="text-sm text-white/60">Paso 1</div>
-                <div class="mt-1 font-semibold">Comprá tu lugar</div>
-
-                <a
-                  href={course.mpPayUrl}
-                  class="mt-4 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
-                  rel="noopener"
-                  target="_blank"
-                >
-                  Pagar con Mercado Pago
-                </a>
-
-                <div class="mt-3 text-xs text-white/55">
-                  Se abre Mercado Pago en una pestaña nueva.
-                </div>
-
-                <div class="mt-5 border-t border-white/10 pt-4">
-                  <div class="text-sm text-white/60">Opcional</div>
-                  <a
-                    href={course.formUrl}
-                    class="mt-2 w-full inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-white/20 hover:bg-white/5 transition"
-                    rel="noopener"
-                    target="_blank"
-                  >
-                    Revisar mi técnica actual
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Steps -->
-        <section id="como-sigue" class="mx-auto max-w-6xl px-4 pb-14">
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-            <h2 class="text-2xl font-semibold">¿Cómo sigue?</h2>
-            <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-              {sections.steps.map((s, idx) => (
-                <div class="rounded-xl border border-white/10 bg-black/30 p-5">
-                  <div class="text-xs text-white/60">Paso {idx + 1}</div>
-                  <div class="mt-1 font-semibold">{s.title}</div>
-                  <p class="mt-2 text-sm text-white/75">{s.desc}</p>
-                </div>
-              ))}
-            </div>
-
-            <div class="mt-7 flex flex-wrap gap-3">
+            <div class="mt-8 flex flex-wrap gap-3">
               <a
-                href={course.mpPayUrl}
+                href="#tecnicas"
+                class="rounded-full bg-[#f7f3ef] px-6 py-3 font-semibold text-black transition hover:opacity-90"
+              >
+                Ver técnicas
+              </a>
+              <a
+                href={site.whatsappUrl}
                 target="_blank"
                 rel="noopener"
-                class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
+                class="rounded-full border border-white/15 px-6 py-3 font-semibold text-white transition hover:bg-white/5"
               >
-                Pagar ahora
+                Reservar por WhatsApp
               </a>
             </div>
+          </div>
 
-           
+          <div class="relative">
+            <div class="absolute -inset-4 rounded-[2rem] bg-[#7a1835]/20 blur-3xl"></div>
+            <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 p-3">
+              <img
+                src="/images/liz-sanchez.jpg"
+                alt="Liz Sánchez, fundadora de La Jefa Studio"
+                class="aspect-[4/5] w-full rounded-[1.5rem] object-cover opacity-90"
+              />
+              <div class="absolute bottom-6 left-6 right-6 rounded-2xl border border-white/10 bg-black/65 p-5 backdrop-blur">
+                <p class="text-xs uppercase tracking-[0.32em] text-white/55">Founder</p>
+                <h2 class="mt-1 text-2xl font-semibold">{site.founder}</h2>
+                <p class="mt-1 text-sm text-white/60">{site.role}</p>
+              </div>
+            </div>
           </div>
         </section>
 
-        <!-- Final message -->
-        <section class="mx-auto max-w-6xl px-4 pb-16">
-          <div class="rounded-2xl border border-white/10 bg-white/5 p-7">
-            <h2 class="text-2xl font-semibold">{sections.finalMessageTitle}</h2>
-            <div class="mt-5 grid md:grid-cols-2 gap-4">
-              {sections.finalMessage.map((line) => (
-                <div class="rounded-xl border border-white/10 bg-black/30 p-4 text-white/80">
-                  {line}
+        <section id="liz" class="mx-auto max-w-7xl px-4 py-16">
+          <div class="grid gap-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 md:p-10 lg:grid-cols-[0.75fr_1.25fr]">
+            <div>
+              <p class="text-sm uppercase tracking-[0.3em] text-[#d8a6b7]">Quién es</p>
+              <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">Liz Sánchez</h2>
+            </div>
+
+            <div class="space-y-5 text-lg leading-relaxed text-white/72">
+              <p>
+                Liz Sánchez es la fundadora de La Jefa Studio, Advanced Artist y PMU Educator.
+                Su trabajo se enfoca en técnicas avanzadas de micropigmentación semipermanente,
+                diseño de cejas, labios y ojos, priorizando resultados naturales, prolijos y adaptados a cada tipo de piel.
+              </p>
+              <p>
+                Con una mirada profesional y actualizada, Liz acompaña a cada clienta desde la evaluación inicial hasta el resultado final,
+                cuidando cada etapa del proceso: diseño, técnica, cicatrización y mantenimiento.
+              </p>
+              <blockquote class="border-l-2 border-[#7a1835] pl-5 text-white">
+                “No se trata solo de pigmento. Se trata de criterio, diseño y confianza.”
+              </blockquote>
+            </div>
+          </div>
+        </section>
+
+        <section id="tecnicas" class="mx-auto max-w-7xl px-4 py-16">
+          <div class="mb-10 max-w-3xl">
+            <p class="text-sm uppercase tracking-[0.3em] text-[#d8a6b7]">Servicios</p>
+            <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
+              Técnicas avanzadas semipermanentes
+            </h2>
+            <p class="mt-4 text-white/60">
+              Cada técnica se elige según el rostro, el tipo de piel, el diseño previo y el resultado buscado.
+            </p>
+          </div>
+
+          <div class="grid gap-6">
+            {pmuServices.map((service) => (
+              <article class="overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04]">
+                <div class="grid gap-0 lg:grid-cols-[0.82fr_1.18fr]">
+                  <div class="relative min-h-[320px]">
+                    <img
+                      src={service.image}
+                      alt={service.name}
+                      class="absolute inset-0 h-full w-full object-cover"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                    <div class="absolute left-5 top-5 rounded-full bg-black/60 px-4 py-2 text-xs uppercase tracking-[0.25em] text-white/70 backdrop-blur">
+                      {service.tag}
+                    </div>
+                  </div>
+
+                  <div class="p-6 md:p-8 lg:p-10">
+                    <h3 class="text-3xl font-semibold tracking-tight">{service.name}</h3>
+                    <p class="mt-2 text-lg text-[#d8a6b7]">{service.subtitle}</p>
+
+                    <div class="mt-6 space-y-4 text-white/65">
+                      <p>{service.description}</p>
+                      <p>{service.ideal}</p>
+                      {service.duration && (
+                        <p class="font-semibold text-white">
+                          Durabilidad estimada: <span class="text-white/70">{service.duration}</span>
+                        </p>
+                      )}
+                    </div>
+
+                    <div class="mt-8 overflow-hidden rounded-2xl border border-white/10">
+                      <div class="grid grid-cols-3 bg-white/10 px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/55">
+                        <div>Sesión</div>
+                        <div>T.D. / T.C.</div>
+                        <div>Efectivo / Transf.</div>
+                      </div>
+
+                      {service.prices.map((price) => (
+                        <div class="grid grid-cols-3 border-t border-white/10 px-4 py-4 text-sm md:text-base">
+                          <div class="font-semibold">{price.session}</div>
+                          <div>{price.card}</div>
+                          <div>{price.cash}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="mantenimientos" class="mx-auto max-w-7xl px-4 py-16">
+          <div class="rounded-[2rem] border border-white/10 bg-[#f7f3ef] p-6 text-black md:p-10">
+            <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-[#7a1835]">Refresh anual</p>
+                <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
+                  Mantenimiento
+                </h2>
+                <p class="mt-5 text-black/65">
+                  El refresh anual está pensado para realizarse en una sesión de mantenimiento, con el objetivo de renovar color, definición y prolijidad del diseño.
+                </p>
+              </div>
+
+              <div class="rounded-[1.5rem] bg-black p-6 text-white">
+                <h3 class="text-xl font-semibold">Importante</h3>
+                <p class="mt-3 text-white/70">
+                  Tu refresh anual incluye 1 sesión de mantenimiento. Una segunda sesión podrá indicarse únicamente si tu piel o tu diseño necesitan un refuerzo extra.
+                </p>
+                <p class="mt-3 text-white/70">
+                  En caso de necesitar una segunda sesión, el valor será el mismo correspondiente a una segunda sesión del servicio.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-8 overflow-hidden rounded-2xl border border-black/10">
+              <div class="grid grid-cols-3 bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60">
+                <div>Técnica</div>
+                <div>T.D. / T.C.</div>
+                <div>Efectivo / Transf.</div>
+              </div>
+
+              {maintenance.map((item) => (
+                <div class="grid grid-cols-3 border-t border-black/10 bg-white px-4 py-4 text-sm md:text-base">
+                  <div class="font-semibold">{item.name}</div>
+                  <div>{item.card}</div>
+                  <div>{item.cash}</div>
                 </div>
               ))}
             </div>
+          </div>
+        </section>
 
-            <div class="mt-7">
-              <a
-                href="#precio"
-                class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold bg-white text-black hover:opacity-90 transition"
-              >
-                Sí, quiero el RESET
-              </a>
+        <section id="cejas" class="mx-auto max-w-7xl px-4 py-16">
+          <div class="mb-10 max-w-3xl">
+            <p class="text-sm uppercase tracking-[0.3em] text-[#d8a6b7]">Cejas</p>
+            <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
+              Brow Laminado Nutritivo
+            </h2>
+            <p class="mt-4 text-white/60">
+              Servicios de cejas pensados para ordenar, definir, fortalecer y realzar la expresión natural del rostro.
+            </p>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-2">
+            {browServices.map((service) => (
+              <article class="rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 md:p-8">
+                <h3 class="text-3xl font-semibold tracking-tight">{service.name}</h3>
+
+                <div class="mt-5 space-y-4 text-white/65">
+                  <p>{service.description}</p>
+                  <p>{service.includes}</p>
+                  {service.duration && (
+                    <p>
+                      <strong class="text-white">Duración estimada:</strong> {service.duration}
+                    </p>
+                  )}
+                  <p>
+                    <strong class="text-white">Ideal para:</strong> {service.ideal}
+                  </p>
+                </div>
+
+                <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                  {service.benefits.map((benefit) => (
+                    <div class="rounded-2xl border border-white/10 bg-black/30 p-4 text-sm text-white/75">
+                      {benefit}
+                    </div>
+                  ))}
+                </div>
+
+                <div class="mt-8 rounded-2xl border border-white/10 bg-black/35 p-5">
+                  <div class="grid grid-cols-2 gap-4">
+                    <div>
+                      <p class="text-xs uppercase tracking-[0.2em] text-white/45">Valor</p>
+                      <p class="mt-1 text-2xl font-semibold">{service.price}</p>
+                    </div>
+                    <div>
+                      <p class="text-xs uppercase tracking-[0.2em] text-white/45">Efectivo</p>
+                      <p class="mt-1 text-2xl font-semibold">{service.cash}</p>
+                    </div>
+                  </div>
+                  <div class="mt-5 border-t border-white/10 pt-5">
+                    <p class="text-sm text-white/60">
+                      Se reserva con una seña de <span class="font-semibold text-white">{service.deposit}</span>.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <p class="mt-6 text-sm text-white/45">
+            Los precios están sujetos a modificaciones sin previo aviso. Los valores se actualizan mensualmente.
+          </p>
+        </section>
+
+        <section id="pagos" class="mx-auto max-w-7xl px-4 py-16">
+          <div class="grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
+            <div class="rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 md:p-8">
+              <p class="text-sm uppercase tracking-[0.3em] text-[#d8a6b7]">Información</p>
+              <h2 class="mt-3 text-4xl font-semibold tracking-tight">Formas de pago</h2>
+              <p class="mt-5 text-white/60">
+                Los valores de micropigmentación están expresados en USD. El pago puede realizarse en efectivo, transferencia o tarjeta.
+              </p>
+            </div>
+
+            <div class="rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 md:p-8">
+              <div class="grid gap-3 sm:grid-cols-2">
+                {paymentMethods.map((method) => (
+                  <div class="rounded-2xl border border-white/10 bg-black/30 p-4 text-white/75">
+                    {method}
+                  </div>
+                ))}
+              </div>
+
+              <div class="mt-6 rounded-2xl bg-[#7a1835] p-5">
+                <p class="font-semibold text-white">
+                  Una vez realizada la reserva, el valor del servicio queda congelado.
+                </p>
+                <p class="mt-2 text-sm text-white/75">
+                  La seña se descuenta del valor final del servicio al momento de abonar la sesión.
+                </p>
+              </div>
+
+              <p class="mt-5 text-sm text-white/50">
+                Los valores en pesos se calculan según la cotización vigente al momento de abonar la seña o realizar el pago correspondiente.
+              </p>
             </div>
           </div>
         </section>
 
-        <!-- Footer -->
-        <footer class="border-t border-white/10">
-          <div class="mx-auto max-w-6xl px-4 py-10 text-sm text-white/60 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-            <div>
-              © {new Date().getFullYear()} {course.brand}. Todos los derechos reservados.
+        <section id="politicas" class="mx-auto max-w-7xl px-4 py-16">
+          <div class="rounded-[2rem] border border-white/10 bg-[#f7f3ef] p-6 text-black md:p-10">
+            <p class="text-sm uppercase tracking-[0.3em] text-[#7a1835]">Reservas</p>
+            <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
+              Políticas de cancelación
+            </h2>
+
+            <div class="mt-8 grid gap-4">
+              {cancellationPolicies.map((policy, index) => (
+                <div class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+                  <div class="flex size-8 shrink-0 items-center justify-center rounded-full bg-black text-sm font-semibold text-white">
+                    {index + 1}
+                  </div>
+                  <p class="text-black/70">{policy}</p>
+                </div>
+              ))}
             </div>
           </div>
-        </footer>
+        </section>
+
+        <section class="mx-auto max-w-7xl px-4 py-20">
+          <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04] p-8 md:p-12">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_10%,rgba(122,24,53,0.35),transparent_35%)]"></div>
+
+            <div class="relative max-w-3xl">
+              <p class="text-sm uppercase tracking-[0.3em] text-[#d8a6b7]">Reservá tu turno</p>
+              <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-6xl">
+                Cada diseño se evalúa de forma personalizada.
+              </h2>
+              <p class="mt-5 text-white/65">
+                Si tenés dudas sobre qué técnica es la indicada para vos, escribinos y te orientamos antes de reservar.
+              </p>
+
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a
+                  href={site.whatsappUrl}
+                  target="_blank"
+                  rel="noopener"
+                  class="rounded-full bg-[#f7f3ef] px-6 py-3 font-semibold text-black transition hover:opacity-90"
+                >
+                  Consultar por WhatsApp
+                </a>
+                <a
+                  href={site.instagramUrl}
+                  target="_blank"
+                  rel="noopener"
+                  class="rounded-full border border-white/15 px-6 py-3 font-semibold text-white transition hover:bg-white/5"
+                >
+                  Ver Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
+
+      <footer class="border-t border-white/10">
+        <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-10 text-sm text-white/45 md:flex-row md:items-center md:justify-between">
+          <p>© {new Date().getFullYear()} {site.brand}. Todos los derechos reservados.</p>
+          <p>Fundadora: {site.founder}</p>
+        </div>
+      </footer>
     </body>
   </html>
 </Layout>
