@@ -1,254 +1,268 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
 
 const site = {
-  brand: 'La Jefa Studio',
-  founder: 'Liz Sánchez',
-  role: 'Fundadora · Advanced Artist & PMU Educator',
+  brand: "La Jefa Studio",
+  founder: "Liz Sánchez",
+  role: "Fundadora · Advanced Artist & PMU Educator",
   whatsappUrl:
-    'https://wa.me/5491123160671?text=Hola%20La%20Jefa%20Studio%2C%20quiero%20consultar%20por%20los%20servicios%20de%20cejas%20naturales%20y%20micropigmentaci%C3%B3n%20minimalista.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20para%20saber%20cu%C3%A1l%20es%20la%20mejor%20opci%C3%B3n%20para%20m%C3%AD.',
-  instagramUrl: 'https://www.instagram.com/its.lajefa',
+    "https://wa.me/5491123160671?text=Hola%20La%20Jefa%20Studio%2C%20quiero%20consultar%20por%20los%20servicios%20de%20cejas%20naturales%20y%20micropigmentaci%C3%B3n%20minimalista.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20para%20saber%20cu%C3%A1l%20es%20la%20mejor%20opci%C3%B3n%20para%20m%C3%AD.",
+  instagramUrl: "https://www.instagram.com/its.lajefa",
 };
 
 const nav = [
-  { label: 'Inicio', href: '#inicio' },
-  { label: 'Cejas naturales', href: '#cejas-naturales' },
-  { label: 'Complementarios', href: '#complementarios' },
-  { label: 'Recuperación', href: '#recovery' },
-  { label: 'Micropigmentación', href: '#micropigmentacion' },
-  { label: 'Remociones', href: '#remociones' },
-  { label: 'Pagos', href: '#pagos' },
+  { label: "Inicio", href: "#inicio" },
+  { label: "Cejas naturales", href: "#cejas-naturales" },
+  { label: "Complementarios", href: "#complementarios" },
+  { label: "Recuperación", href: "#recovery" },
+  { label: "Micropigmentación", href: "#micropigmentacion" },
+  { label: "Remociones", href: "#remociones" },
+  { label: "Pagos", href: "#pagos" },
 ];
 
 const naturalBrowsServices = [
   {
-    name: 'Diseño y perfilado de cejas',
-    subtitle: 'Orden, definición y armonía respetando tu ceja natural.',
+    name: "Diseño y perfilado de cejas",
+    subtitle: "Orden, definición y armonía respetando tu ceja natural.",
     description:
-      'Servicio ideal para limpiar, ordenar y definir la forma de tus cejas según tu rostro, sin modificar su esencia natural.',
+      "Servicio ideal para limpiar, ordenar y definir la forma de tus cejas según tu rostro, sin modificar su esencia natural.",
     ideal:
-      'Ideal para quienes buscan mantener sus cejas prolijas, simétricas y con una forma más favorecedora.',
+      "Ideal para quienes buscan mantener sus cejas prolijas, simétricas y con una forma más favorecedora.",
     options: [
       {
-        professional: 'Con Liz Sánchez ✨',
+        professional: "Con Liz Sánchez ✨",
         availability: null,
-        price: '$60.000',
-        cash: '$55.000',
+        price: "$60.000",
+        cash: "$55.000",
       },
       {
-        professional: 'Con Staff 💫',
-        availability: 'Jueves, viernes y sábado',
-        price: '$45.000',
-        cash: '$40.000',
+        professional: "Con Staff 💫",
+        availability: "Jueves, viernes y sábado",
+        price: "$45.000",
+        cash: "$40.000",
       },
     ],
   },
   {
-    name: 'Brow Laminado Nutritivo',
-    subtitle: 'Cejas más ordenadas, elevadas y con efecto de mayor densidad.',
+    name: "Brow Laminado Nutritivo",
+    subtitle: "Cejas más ordenadas, elevadas y con efecto de mayor densidad.",
     description:
-      'Tratamiento que eleva, alinea y estructura las cejas, fijando los vellos en la dirección deseada para lograr un efecto de mayor densidad, simetría y orden.',
+      "Tratamiento que eleva, alinea y estructura las cejas, fijando los vellos en la dirección deseada para lograr un efecto de mayor densidad, simetría y orden.",
     ideal:
-      'Ideal para todo tipo de cejas, especialmente cejas frágiles, finas o dañadas. Incluye diseño, perfilado y nutrición profunda.',
-    duration: '45 a 60 días',
+      "Ideal para todo tipo de cejas, especialmente cejas frágiles, finas o dañadas. Incluye diseño, perfilado y nutrición profunda.",
+    duration: "45 a 60 días",
     benefits: [
-      'Repara el daño',
-      'Fortalece el folículo',
-      'Prolonga el resultado',
-      'Aporta brillo, suavidad y grosor',
+      "Repara el daño",
+      "Fortalece el folículo",
+      "Prolonga el resultado",
+      "Aporta brillo, suavidad y grosor",
     ],
-    price: '$75.000',
-    cash: '$70.000',
-    deposit: '$20.000',
+    options: [
+      {
+        professional: "Con Liz Sánchez ✨",
+        availability: null,
+        price: "$80.000",
+        cash: "$75.000",
+      },
+      {
+        professional: "Con Staff 💫",
+        availability: "Jueves, viernes y sábado",
+        price: "$65.000",
+        cash: "$60.000",
+      },
+    ],
+    deposit: "$20.000",
   },
   {
-    name: 'Diseño y perfilado + alisado',
-    subtitle: 'Para cejas rebeldes que necesitan más control y dirección.',
+    name: "Diseño y perfilado + alisado",
+    subtitle: "Para cejas rebeldes que necesitan más control y dirección.",
     description:
-      'Tratamiento pensado para domar cejas rebeldes y ayudar a que tengan una línea más definida, prolija y ordenada.',
+      "Tratamiento pensado para domar cejas rebeldes y ayudar a que tengan una línea más definida, prolija y ordenada.",
     ideal:
-      'Ideal para cejas con pelos duros, cruzados, rebeldes o difíciles de peinar.',
-    duration: '35 a 45 días, según el tipo de pelo',
-    price: '$65.000',
-    cash: '$60.000',
-    deposit: '$10.000',
+      "Ideal para cejas con pelos duros, cruzados, rebeldes o difíciles de peinar.",
+    duration: "35 a 45 días, según el tipo de pelo",
+    price: "$65.000",
+    cash: "$60.000",
+    deposit: "$10.000",
   },
   {
-    name: 'Lash Lifting Nutritivo',
-    subtitle: 'Pestañas elevadas, fortalecidas y naturalmente definidas.',
+    name: "Lash Lifting Nutritivo",
+    subtitle: "Pestañas elevadas, fortalecidas y naturalmente definidas.",
     description:
-      'Tratamiento ideal para elevar tus pestañas desde la raíz de una manera sutil y natural. Se complementa con una fórmula nutritiva enriquecida con vitaminas, queratina, aceites naturales y péptidos, diseñada para reparar, fortalecer y nutrir profundamente el vello después del proceso químico.',
+      "Tratamiento ideal para elevar tus pestañas desde la raíz de una manera sutil y natural. Se complementa con una fórmula nutritiva enriquecida con vitaminas, queratina, aceites naturales y péptidos, diseñada para reparar, fortalecer y nutrir profundamente el vello después del proceso químico.",
     ideal:
-      'Ideal para quienes buscan realzar su mirada conservando un resultado natural y, al mismo tiempo, cuidar la salud de sus pestañas.',
-    duration: '45 a 60 días aproximadamente, según el ciclo de las pestañas de cada persona',
+      "Ideal para quienes buscan realzar su mirada conservando un resultado natural y, al mismo tiempo, cuidar la salud de sus pestañas.",
+    duration:
+      "45 a 60 días aproximadamente, según el ciclo de las pestañas de cada persona",
     benefits: [
-      'Repara el daño',
-      'Fortalece el folículo y ayuda a reducir la caída',
-      'Prolonga el resultado del lifting',
-      'Aporta brillo, suavidad y grosor al vello',
-      'Previene la resequedad y la rigidez',
+      "Repara el daño",
+      "Fortalece el folículo y ayuda a reducir la caída",
+      "Prolonga el resultado del lifting",
+      "Aporta brillo, suavidad y grosor al vello",
+      "Previene la resequedad y la rigidez",
     ],
-    price: '$80.000',
-    cash: '$75.000',
-    deposit: '$20.000',
+    price: "$80.000",
+    cash: "$75.000",
+    deposit: "$20.000",
   },
 ];
 
 const complementaryServices = [
   {
-    name: 'Henna',
-    subtitle: 'Definición temporal para potenciar el diseño de tus cejas.',
+    name: "Henna",
+    subtitle: "Definición temporal para potenciar el diseño de tus cejas.",
     description:
-      'Tinte temporal que sirve para potenciar el diseño de las cejas, aportar definición y dar un efecto visual más marcado por algunos días.',
-    duration: '8 a 10 días máximo',
-    price: '$18.000',
-    cash: '$15.000',
+      "Tinte temporal que sirve para potenciar el diseño de las cejas, aportar definición y dar un efecto visual más marcado por algunos días.",
+    duration: "8 a 10 días máximo",
+    price: "$18.000",
+    cash: "$15.000",
   },
   {
-    name: 'Tinte de cejas',
-    subtitle: 'Color sutil para pelos claros, translúcidos o con canas.',
+    name: "Tinte de cejas",
+    subtitle: "Color sutil para pelos claros, translúcidos o con canas.",
     description:
-      'El tinte para cejas se utiliza para oscurecer el aspecto de los pelos translúcidos, muy volátiles o con canas, logrando una ceja más visible y definida.',
-    duration: 'Duración variable según tipo de pelo y cuidados',
-    price: '$18.000',
-    cash: '$15.000',
+      "El tinte para cejas se utiliza para oscurecer el aspecto de los pelos translúcidos, muy volátiles o con canas, logrando una ceja más visible y definida.",
+    duration: "Duración variable según tipo de pelo y cuidados",
+    price: "$18.000",
+    cash: "$15.000",
   },
 ];
 
 const recoveryService = {
-  name: 'Brow Recovery Pro',
-  tag: 'Estimulación avanzada',
-  subtitle:
-    'Microactivación folicular para recuperar el crecimiento de tus cejas desde la raíz.',
+  name: "Tratamiento regenerativo para cejas",
+  tag: "Recuperación natural",
+  subtitle: "Recuperá el crecimiento natural de tus cejas.",
   description:
-    'En esta terapia trabajamos con un protocolo de microactivación folicular, un tratamiento que utiliza microagujas para generar canales controlados en la piel y facilitar la absorción de activos específicos orientados a estimular el folículo piloso y acompañar el crecimiento capilar.',
+    "Un tratamiento de estimulación folicular que ayuda a favorecer el crecimiento natural del vello y mejorar la densidad de las cejas.",
   process:
-    'Antes de comenzar se realiza un análisis previo personalizado. El tratamiento se lleva a cabo en un mínimo de 3 sesiones, con intervalos de 25 a 30 días, ajustado según la edad y condición del vello de cada clienta.',
-  ideal:
-    'Ideal para cejas con pérdida de densidad, zonas despobladas o daño estructural. Una terapia de recuperación profunda para volver a construir tu marco natural.',
+    "Realizamos una evaluación personalizada para determinar si el tratamiento es adecuado para tu caso. Generalmente se recomiendan 3 sesiones, con intervalos de 25 a 30 días.",
+  ideal: [
+    "Cejas con poca densidad.",
+    "Zonas donde el pelo dejó de crecer.",
+    "Depilación excesiva.",
+    "Pérdida de densidad por estrés, cambios hormonales u otros factores temporales.",
+  ],
   phrase:
-    'Desde la raíz, con intención. En La Jefa, tus cejas tienen una segunda oportunidad.',
-  price: '$65.000',
-  cash: '$60.000',
+    "Nuestro objetivo es ayudar a recuperar tus propias cejas de forma natural.",
+  price: "$65.000",
+  cash: "$60.000",
 };
 
 const pmuServices = [
   {
-    name: 'ADHOC Brows',
-    tag: 'Cejas hiperrealistas',
-    subtitle: 'Técnica pelo a pelo para reconstruir cejas de forma natural.',
+    name: "ADHOC Brows",
+    tag: "Cejas hiperrealistas",
+    subtitle: "Técnica pelo a pelo para reconstruir cejas de forma natural.",
     description:
-      'Nuestra técnica más avanzada y solicitada. Se basa en el hiperrealismo pelo a pelo para lograr un efecto extremadamente natural, con detalles similares a una ceja real.',
+      "Nuestra técnica más avanzada y solicitada. Se basa en el hiperrealismo pelo a pelo para lograr un efecto extremadamente natural, con detalles similares a una ceja real.",
     ideal:
-      'Ideal para reconstruir cejas con alopecias, pieles sensibles, pieles maduras o personas que buscan recuperar estructura sin perder naturalidad.',
-    duration: '1 año y medio a 2 años máximo',
-    image: '/adhoc.jpeg',
+      "Ideal para reconstruir cejas con alopecias, pieles sensibles, pieles maduras o personas que buscan recuperar estructura sin perder naturalidad.",
+    duration: "1 año y medio a 2 años máximo",
+    image: "/adhoc.jpeg",
     prices: [
-      { session: 'Primera sesión', card: '310 USD', cash: '250 USD' },
-      { session: 'Segunda sesión', card: '200 USD', cash: '150 USD' },
+      { session: "Primera sesión", card: "310 USD", cash: "250 USD" },
+      { session: "Segunda sesión", card: "200 USD", cash: "150 USD" },
     ],
   },
   {
-    name: 'Ombré Brows',
-    tag: 'Efecto polvo',
-    subtitle: 'Definición suave, prolija y duradera.',
+    name: "Ombré Brows",
+    tag: "Efecto polvo",
+    subtitle: "Definición suave, prolija y duradera.",
     description:
-      'Técnica de sombreado con degradé natural, ideal para lograr cejas más definidas, prolijas y duraderas. Permite cubrir pequeños huecos, aportar estructura y mejorar la simetría.',
+      "Técnica de sombreado con degradé natural, ideal para lograr cejas más definidas, prolijas y duraderas. Permite cubrir pequeños huecos, aportar estructura y mejorar la simetría.",
     ideal:
-      'Recomendada para pieles grasas, porosas, sensibles o para quienes buscan un resultado más definido que el pelo a pelo, sin perder elegancia.',
-    duration: '1 año y medio a 2 años máximo',
-    image: '/ombre.jpeg',
+      "Recomendada para pieles grasas, porosas, sensibles o para quienes buscan un resultado más definido que el pelo a pelo, sin perder elegancia.",
+    duration: "1 año y medio a 2 años máximo",
+    image: "/ombre.jpeg",
     prices: [
-      { session: 'Primera sesión', card: '250 USD', cash: '200 USD' },
-      { session: 'Segunda sesión', card: '180 USD', cash: '140 USD' },
+      { session: "Primera sesión", card: "250 USD", cash: "200 USD" },
+      { session: "Segunda sesión", card: "180 USD", cash: "140 USD" },
     ],
   },
   {
-    name: 'Blossom Lips',
-    tag: 'Labios',
-    subtitle: 'Color, neutralización y definición natural.',
+    name: "Blossom Lips",
+    tag: "Labios",
+    subtitle: "Color, neutralización y definición natural.",
     description:
-      'Técnica indicada para corregir, neutralizar o crear nuevos tonos en labios oscuros, manchados, violáceos o despigmentados por zonas.',
+      "Técnica indicada para corregir, neutralizar o crear nuevos tonos en labios oscuros, manchados, violáceos o despigmentados por zonas.",
     ideal:
-      'También permite redefinir bordes desdibujados y aportar tonos más vivos, saludables y naturales como rosa, sandía, nude, coral o melocotón.',
-    duration: '2 a 3 años máximo',
-    image: '/blossom.jpeg',
+      "También permite redefinir bordes desdibujados y aportar tonos más vivos, saludables y naturales como rosa, sandía, nude, coral o melocotón.",
+    duration: "2 a 3 años máximo",
+    image: "/blossom.jpeg",
     prices: [
-      { session: 'Primera sesión', card: '250 USD', cash: '200 USD' },
-      { session: 'Segunda sesión', card: '180 USD', cash: '140 USD' },
+      { session: "Primera sesión", card: "250 USD", cash: "200 USD" },
+      { session: "Segunda sesión", card: "180 USD", cash: "140 USD" },
     ],
   },
   {
-    name: 'Delineado de ojos',
-    tag: 'Mirada',
-    subtitle: 'Realce sutil y elegante de la mirada.',
+    name: "Delineado de ojos",
+    tag: "Mirada",
+    subtitle: "Realce sutil y elegante de la mirada.",
     description:
-      'El delineado semipermanente es ideal para resaltar la mirada, definir los ojos y generar una línea de pestañas más tupida.',
+      "El delineado semipermanente es ideal para resaltar la mirada, definir los ojos y generar una línea de pestañas más tupida.",
     ideal:
-      'Se trabaja de forma personalizada según la estructura del ojo, el tipo de piel y el efecto deseado.',
+      "Se trabaja de forma personalizada según la estructura del ojo, el tipo de piel y el efecto deseado.",
     duration: null,
-    image: '/deliniado.jpeg',
+    image: "/deliniado.jpeg",
     prices: [
-      { session: 'Primera sesión', card: '310 USD', cash: '250 USD' },
-      { session: 'Segunda sesión', card: '200 USD', cash: '150 USD' },
+      { session: "Primera sesión", card: "310 USD", cash: "250 USD" },
+      { session: "Segunda sesión", card: "200 USD", cash: "150 USD" },
     ],
   },
 ];
 
 const removalServices = [
   {
-    name: 'Remoción química',
-    subtitle: 'Aclarado progresivo de pigmentos de trabajos anteriores.',
+    name: "Remoción química",
+    subtitle: "Aclarado progresivo de pigmentos de trabajos anteriores.",
     description:
-      'Tratamiento que permite aclarar o eliminar pigmentos de trabajos anteriores mediante una solución química que ayuda a que el pigmento salga de la piel de forma progresiva.',
-    note:
-      'Cada caso es distinto. La cantidad de sesiones se evalúa con la profesional según la intensidad del color, el estado del pigmento y la respuesta de la piel.',
+      "Tratamiento que permite aclarar o eliminar pigmentos de trabajos anteriores mediante una solución química que ayuda a que el pigmento salga de la piel de forma progresiva.",
+    note: "Cada caso es distinto. La cantidad de sesiones se evalúa con la profesional según la intensidad del color, el estado del pigmento y la respuesta de la piel.",
     packs: [
-      { name: '1 sesión', price: '70 USD' },
-      { name: '2 sesiones', price: '120 USD' },
-      { name: '3 sesiones', price: '170 USD' },
+      { name: "1 sesión", price: "70 USD" },
+      { name: "2 sesiones", price: "120 USD" },
+      { name: "3 sesiones", price: "170 USD" },
     ],
   },
   {
-    name: 'Remoción química + Plasma Pen + nuevas cejas',
-    subtitle: 'Proceso correctivo avanzado en 4 fases.',
+    name: "Remoción química + Plasma Pen + nuevas cejas",
+    subtitle: "Proceso correctivo avanzado en 4 fases.",
     description:
-      'Tratamiento correctivo diseñado para eliminar o aclarar micropigmentaciones no deseadas, combinando remoción química y tecnología Plasma Pen para acompañar la regeneración cutánea y mejorar visiblemente la zona tratada.',
-    note:
-      'A este tratamiento se suma un nuevo diseño de cejas con micropigmentación. La técnica se elige de forma totalmente personalizada según la necesidad de cada ceja, pudiendo incluso combinar técnicas para lograr el mejor resultado.',
+      "Tratamiento correctivo diseñado para eliminar o aclarar micropigmentaciones no deseadas, combinando remoción química y tecnología Plasma Pen para acompañar la regeneración cutánea y mejorar visiblemente la zona tratada.",
+    note: "A este tratamiento se suma un nuevo diseño de cejas con micropigmentación. La técnica se elige de forma totalmente personalizada según la necesidad de cada ceja, pudiendo incluso combinar técnicas para lograr el mejor resultado.",
     duration:
-      'El proceso completo tiene una duración de 4 sesiones, con intervalos de 25/30 a 45 días según cada tipo de piel y complejidad del trabajo.',
+      "El proceso completo tiene una duración de 4 sesiones, con intervalos de 25/30 a 45 días según cada tipo de piel y complejidad del trabajo.",
     phases: [
-      '2 sesiones de remoción',
-      '2 sesiones de micropigmentación de cejas',
+      "2 sesiones de remoción",
+      "2 sesiones de micropigmentación de cejas",
     ],
-    total: '600 USD',
-    perSession: 'Equivale a 150 USD por sesión',
+    total: "600 USD",
+    perSession: "Equivale a 150 USD por sesión",
   },
 ];
 
 const maintenance = [
-  { name: 'ADHOC Brows', card: '250 USD', cash: '200 USD' },
-  { name: 'Ombré Brows', card: '200 USD', cash: '160 USD' },
-  { name: 'Blossom Lips', card: '200 USD', cash: '160 USD' },
-  { name: 'Delineado de ojos', card: '250 USD', cash: '200 USD' },
+  { name: "ADHOC Brows", card: "250 USD", cash: "200 USD" },
+  { name: "Ombré Brows", card: "200 USD", cash: "160 USD" },
+  { name: "Blossom Lips", card: "200 USD", cash: "160 USD" },
+  { name: "Delineado de ojos", card: "250 USD", cash: "200 USD" },
 ];
 
 const paymentMethods = [
-  'Efectivo en pesos o dólares en el estudio.',
-  'Transferencia bancaria en pesos.',
-  'Tarjeta de débito.',
-  'Tarjeta de crédito en 1 cuota para servicios generales.',
-  'Para el paquete de remoción + nuevas cejas: tarjeta de crédito hasta 2 cuotas sin interés.',
+  "Efectivo en pesos o dólares en el estudio.",
+  "Transferencia bancaria en pesos.",
+  "Tarjeta de débito.",
+  "Tarjeta de crédito en 1 cuota para servicios generales.",
+  "Para el paquete de remoción + nuevas cejas: tarjeta de crédito hasta 2 cuotas sin interés.",
 ];
 
 const cancellationPolicies = [
-  'Al reservar un turno con La Jefa Studio, estás asumiendo un compromiso con el estudio y con la profesional a cargo del servicio.',
-  'Para reservar tu lugar, se requiere el pago de una seña.',
-  'Los turnos deben cancelarse o reprogramarse con un mínimo de 24 horas de anticipación.',
-  'Cumpliendo con el aviso previo, el turno podrá ser reprogramado para una próxima fecha disponible.',
-  'Los turnos pueden ser reprogramados una sola vez.',
-  'En caso de no asistir o cancelar fuera del plazo de 24 horas, se pierde el turno y la seña abonada, sin excepción.',
+  "Al reservar un turno con La Jefa Studio, estás asumiendo un compromiso con el estudio y con la profesional a cargo del servicio.",
+  "Para reservar tu lugar, se requiere el pago de una seña.",
+  "Los turnos deben cancelarse o reprogramarse con un mínimo de 24 horas de anticipación.",
+  "Cumpliendo con el aviso previo, el turno podrá ser reprogramado para una próxima fecha disponible.",
+  "Los turnos pueden ser reprogramados una sola vez.",
+  "En caso de no asistir o cancelar fuera del plazo de 24 horas, se pierde el turno y la seña abonada, sin excepción.",
 ];
 ---
 
@@ -265,19 +279,27 @@ const cancellationPolicies = [
     </head>
 
     <body class="min-h-screen bg-white text-black antialiased">
-      <header class="sticky top-0 z-50 border-b border-black/10 bg-white/85 backdrop-blur-xl">
-        <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4">
+      <header
+        class="sticky top-0 z-50 border-b border-black/10 bg-white/85 backdrop-blur-xl"
+      >
+        <div
+          class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4"
+        >
           <a href="#inicio" aria-label="Ir al inicio">
-            <div class="text-xs uppercase tracking-[0.35em] text-black/50">La Jefa</div>
+            <div class="text-xs uppercase tracking-[0.35em] text-black/50">
+              La Jefa
+            </div>
             <div class="text-lg font-semibold tracking-tight">Studio</div>
           </a>
 
           <nav class="hidden items-center gap-6 text-sm text-black/60 xl:flex">
-            {nav.map((item) => (
-              <a href={item.href} class="transition hover:text-black">
-                {item.label}
-              </a>
-            ))}
+            {
+              nav.map((item) => (
+                <a href={item.href} class="transition hover:text-black">
+                  {item.label}
+                </a>
+              ))
+            }
           </nav>
 
           <a
@@ -298,16 +320,22 @@ const cancellationPolicies = [
           class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:pb-24 lg:pt-24"
         >
           <div>
-            <div class="mb-5 inline-flex rounded-full border border-black/10 px-4 py-2 text-xs uppercase tracking-[0.28em] text-black/55">
+            <div
+              class="mb-5 inline-flex rounded-full border border-black/10 px-4 py-2 text-xs uppercase tracking-[0.28em] text-black/55"
+            >
               Micropigmentación minimalista
             </div>
 
-            <h1 class="max-w-4xl text-5xl font-semibold leading-[0.95] tracking-[-0.055em] md:text-7xl">
+            <h1
+              class="max-w-4xl text-5xl font-semibold leading-[0.95] tracking-[-0.055em] md:text-7xl"
+            >
               La Jefa Studio
             </h1>
 
             <p class="mt-6 max-w-2xl text-xl leading-relaxed text-black/70">
-              Micropigmentación minimalista, recuperación de cejas naturales y experiencias personalizadas diseñadas para resaltar tu belleza de forma auténtica.
+              Micropigmentación minimalista, recuperación de cejas naturales y
+              experiencias personalizadas diseñadas para resaltar tu belleza de
+              forma auténtica.
             </p>
 
             <div class="mt-8 flex flex-wrap gap-3">
@@ -330,15 +358,21 @@ const cancellationPolicies = [
           </div>
 
           <div class="relative">
-            <div class="overflow-hidden rounded-[2rem] border border-black/10 bg-neutral-100 p-3">
+            <div
+              class="overflow-hidden rounded-[2rem] border border-black/10 bg-neutral-100 p-3"
+            >
               <img
                 src="/liz.jpeg"
                 alt="Liz Sánchez, fundadora de La Jefa Studio"
                 class="aspect-[4/5] w-full rounded-[1.5rem] object-cover"
               />
 
-              <div class="absolute bottom-6 left-6 right-6 rounded-2xl border border-white/20 bg-black/70 p-5 text-white backdrop-blur">
-                <p class="text-xs uppercase tracking-[0.32em] text-white/55">Founder</p>
+              <div
+                class="absolute bottom-6 left-6 right-6 rounded-2xl border border-white/20 bg-black/70 p-5 text-white backdrop-blur"
+              >
+                <p class="text-xs uppercase tracking-[0.32em] text-white/55">
+                  Founder
+                </p>
                 <h2 class="mt-1 text-2xl font-semibold">{site.founder}</h2>
                 <p class="mt-1 text-sm text-white/60">{site.role}</p>
               </div>
@@ -348,45 +382,63 @@ const cancellationPolicies = [
 
         <!-- BIENVENIDA -->
         <section class="mx-auto max-w-7xl px-4 py-16">
-          <div class="grid gap-10 border-y border-black/10 py-16 lg:grid-cols-[0.8fr_1.2fr]">
+          <div
+            class="grid gap-10 border-y border-black/10 py-16 lg:grid-cols-[0.8fr_1.2fr]"
+          >
             <div>
-              <p class="text-sm uppercase tracking-[0.3em] text-black/45">Bienvenida</p>
-              <h2 class="mt-3 text-5xl font-semibold tracking-[-0.055em] md:text-7xl">
+              <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+                Bienvenida
+              </p>
+              <h2
+                class="mt-3 text-5xl font-semibold tracking-[-0.055em] md:text-7xl"
+              >
                 Me alegra que estés acá.
               </h2>
             </div>
 
             <div class="space-y-6 text-lg leading-relaxed text-black/68">
               <p>
-                Si llegaste hasta este lugar, probablemente estés buscando algo más que un tratamiento.
+                Si llegaste hasta este lugar, probablemente estés buscando algo
+                más que un tratamiento.
               </p>
 
               <p>
-                Un espacio donde sentirte escuchada, comprendida y acompañada para encontrar la mejor solución para vos.
+                Un espacio donde sentirte escuchada, comprendida y acompañada
+                para encontrar la mejor solución para vos.
               </p>
 
-              <p>
-                Por eso trabajamos con dos enfoques diferentes.
-              </p>
+              <p>Por eso trabajamos con dos enfoques diferentes.</p>
 
               <div class="grid gap-4 md:grid-cols-2">
-                <div class="rounded-[1.5rem] border border-black/10 bg-neutral-50 p-5">
-                  <h3 class="text-xl font-semibold text-black">Cejas naturales</h3>
+                <div
+                  class="rounded-[1.5rem] border border-black/10 bg-neutral-50 p-5"
+                >
+                  <h3 class="text-xl font-semibold text-black">
+                    Cejas naturales
+                  </h3>
                   <p class="mt-3 text-base text-black/62">
-                    Servicios como diseño y perfilado, laminado y tratamientos de recuperación, fortalecimiento y bioestimulación para potenciar tus propias cejas.
+                    Servicios como diseño y perfilado, laminado y tratamientos
+                    de recuperación, fortalecimiento y bioestimulación para
+                    potenciar tus propias cejas.
                   </p>
                 </div>
 
-                <div class="rounded-[1.5rem] border border-black/10 bg-black p-5 text-white">
+                <div
+                  class="rounded-[1.5rem] border border-black/10 bg-black p-5 text-white"
+                >
                   <h3 class="text-xl font-semibold">Micropigmentación</h3>
                   <p class="mt-3 text-base text-white/68">
-                    Técnicas personalizadas para reconstruir, completar o redefinir cejas debido a pérdida de densidad, alopecias, procedimientos previos o búsqueda de mayor estructura y armonía.
+                    Técnicas personalizadas para reconstruir, completar o
+                    redefinir cejas debido a pérdida de densidad, alopecias,
+                    procedimientos previos o búsqueda de mayor estructura y
+                    armonía.
                   </p>
                 </div>
               </div>
 
               <p class="font-medium text-black">
-                Cada mujer es única. Y nuestro trabajo es ayudarte a encontrar la opción ideal para vos.
+                Cada mujer es única. Y nuestro trabajo es ayudarte a encontrar
+                la opción ideal para vos.
               </p>
             </div>
           </div>
@@ -395,139 +447,204 @@ const cancellationPolicies = [
         <!-- CEJAS NATURALES -->
         <section id="cejas-naturales" class="mx-auto max-w-7xl px-4 py-16">
           <div class="mb-10 max-w-3xl">
-            <p class="text-sm uppercase tracking-[0.3em] text-black/45">Primer enfoque</p>
-            <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+            <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+              Primer enfoque
+            </p>
+            <h2
+              class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+            >
               Cejas naturales
             </h2>
             <p class="mt-4 text-black/60">
-              Servicios personalizados y orientados a potenciar tus propias cejas antes de pensar en una técnica semipermanente.
+              Servicios personalizados y orientados a potenciar tus propias
+              cejas antes de pensar en una técnica semipermanente.
             </p>
           </div>
 
           <div class="grid gap-6 lg:grid-cols-2">
-            {naturalBrowsServices.map((service) => (
-              <article class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
-                <h3 class="text-3xl font-semibold tracking-[-0.04em]">{service.name}</h3>
-                <p class="mt-3 text-lg text-black/65">{service.subtitle}</p>
+            {
+              naturalBrowsServices.map((service) => (
+                <article class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
+                  <h3 class="text-3xl font-semibold tracking-[-0.04em]">
+                    {service.name}
+                  </h3>
+                  <p class="mt-3 text-lg text-black/65">{service.subtitle}</p>
 
-                <div class="mt-6 space-y-4 text-black/60">
-                  <p>{service.description}</p>
-                  <p>{service.ideal}</p>
+                  <div class="mt-6 space-y-4 text-black/60">
+                    <p>{service.description}</p>
+                    <p>{service.ideal}</p>
 
-                  {service.duration && (
-                    <p>
-                      <strong class="text-black">Duración estimada:</strong> {service.duration}
-                    </p>
-                  )}
-                </div>
-
-                {service.benefits && (
-                  <div class="mt-6 grid gap-2">
-                    {service.benefits.map((benefit) => (
-                      <div class="rounded-full border border-black/10 bg-white px-4 py-2 text-sm text-black/65">
-                        {benefit}
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {service.options ? (
-                  <div class="mt-8 grid gap-3">
-                    {service.options.map((option) => (
-                      <div class="rounded-2xl border border-black/10 bg-white p-5">
-                        <div class="mb-4">
-                          <p class="text-lg font-semibold">{option.professional}</p>
-                          {option.availability && (
-                            <p class="mt-1 text-sm text-black/50">{option.availability}</p>
-                          )}
-                        </div>
-
-                        <div class="grid grid-cols-2 gap-4">
-                          <div>
-                            <p class="text-xs uppercase tracking-[0.2em] text-black/40">Valor</p>
-                            <p class="mt-1 text-2xl font-semibold">{option.price}</p>
-                          </div>
-
-                          <div>
-                            <p class="text-xs uppercase tracking-[0.2em] text-black/40">Efectivo</p>
-                            <p class="mt-1 text-2xl font-semibold">{option.cash}</p>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                ) : (
-                  <div class="mt-8 rounded-2xl border border-black/10 bg-white p-5">
-                    <div class="grid grid-cols-2 gap-4">
-                      <div>
-                        <p class="text-xs uppercase tracking-[0.2em] text-black/40">Valor</p>
-                        <p class="mt-1 text-2xl font-semibold">{service.price}</p>
-                      </div>
-
-                      <div>
-                        <p class="text-xs uppercase tracking-[0.2em] text-black/40">Efectivo / Transf.</p>
-                        <p class="mt-1 text-2xl font-semibold">{service.cash}</p>
-                      </div>
-                    </div>
-
-                    {service.deposit && (
-                      <div class="mt-5 border-t border-black/10 pt-5">
-                        <p class="text-sm text-black/55">
-                          Se reserva con una seña de <span class="font-semibold text-black">{service.deposit}</span>.
-                        </p>
-                      </div>
+                    {service.duration && (
+                      <p>
+                        <strong class="text-black">Duración estimada:</strong>{" "}
+                        {service.duration}
+                      </p>
                     )}
                   </div>
-                )}
-              </article>
-            ))}
+
+                  {service.benefits && (
+                    <div class="mt-6 grid gap-2">
+                      {service.benefits.map((benefit) => (
+                        <div class="rounded-full border border-black/10 bg-white px-4 py-2 text-sm text-black/65">
+                          {benefit}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {service.options ? (
+                    <div class="mt-8 grid gap-3">
+                      {service.options.map((option) => (
+                        <div class="rounded-2xl border border-black/10 bg-white p-5">
+                          <div class="mb-4">
+                            <p class="text-lg font-semibold">
+                              {option.professional}
+                            </p>
+                            {option.availability && (
+                              <p class="mt-1 text-sm text-black/50">
+                                {option.availability}
+                              </p>
+                            )}
+                          </div>
+
+                          <div class="grid grid-cols-2 gap-4">
+                            <div>
+                              <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                                Valor
+                              </p>
+                              <p class="mt-1 text-2xl font-semibold">
+                                {option.price}
+                              </p>
+                            </div>
+
+                            <div>
+                              <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                                Efectivo
+                              </p>
+                              <p class="mt-1 text-2xl font-semibold">
+                                {option.cash}
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      ))}
+
+                      {service.deposit && (
+                        <div class="rounded-2xl border border-black/10 bg-white p-5">
+                          <p class="text-sm text-black/55">
+                            Se reserva con una seña de{" "}
+                            <span class="font-semibold text-black">
+                              {service.deposit}
+                            </span>
+                            .
+                          </p>
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <div class="mt-8 rounded-2xl border border-black/10 bg-white p-5">
+                      <div class="grid grid-cols-2 gap-4">
+                        <div>
+                          <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                            Valor
+                          </p>
+                          <p class="mt-1 text-2xl font-semibold">
+                            {service.price}
+                          </p>
+                        </div>
+
+                        <div>
+                          <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                            Efectivo / Transf.
+                          </p>
+                          <p class="mt-1 text-2xl font-semibold">
+                            {service.cash}
+                          </p>
+                        </div>
+                      </div>
+
+                      {service.deposit && (
+                        <div class="mt-5 border-t border-black/10 pt-5">
+                          <p class="text-sm text-black/55">
+                            Se reserva con una seña de{" "}
+                            <span class="font-semibold text-black">
+                              {service.deposit}
+                            </span>
+                            .
+                          </p>
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </article>
+              ))
+            }
           </div>
 
           <p class="mt-6 text-sm text-black/45">
-            Los precios están sujetos a modificaciones sin previo aviso. Los valores pueden actualizarse mensualmente.
+            Los precios están sujetos a modificaciones sin previo aviso. Los
+            valores pueden actualizarse mensualmente.
           </p>
         </section>
 
         <!-- COMPLEMENTARIOS -->
         <section id="complementarios" class="mx-auto max-w-7xl px-4 py-16">
           <div class="mb-10 max-w-3xl">
-            <p class="text-sm uppercase tracking-[0.3em] text-black/45">Servicios complementarios</p>
-            <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+            <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+              Servicios complementarios
+            </p>
+            <h2
+              class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+            >
               Detalles que potencian tu diseño
             </h2>
             <p class="mt-4 text-black/60">
-              Servicios rápidos y temporales pensados para aportar definición, color y mayor presencia a tus cejas naturales.
+              Servicios rápidos y temporales pensados para aportar definición,
+              color y mayor presencia a tus cejas naturales.
             </p>
           </div>
 
           <div class="grid gap-6 lg:grid-cols-2">
-            {complementaryServices.map((service) => (
-              <article class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
-                <h3 class="text-3xl font-semibold tracking-[-0.04em]">{service.name}</h3>
-                <p class="mt-3 text-lg text-black/65">{service.subtitle}</p>
+            {
+              complementaryServices.map((service) => (
+                <article class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
+                  <h3 class="text-3xl font-semibold tracking-[-0.04em]">
+                    {service.name}
+                  </h3>
+                  <p class="mt-3 text-lg text-black/65">{service.subtitle}</p>
 
-                <div class="mt-6 space-y-4 text-black/60">
-                  <p>{service.description}</p>
-                  <p>
-                    <strong class="text-black">Duración estimada:</strong> {service.duration}
-                  </p>
-                </div>
+                  <div class="mt-6 space-y-4 text-black/60">
+                    <p>{service.description}</p>
+                    <p>
+                      <strong class="text-black">Duración estimada:</strong>{" "}
+                      {service.duration}
+                    </p>
+                  </div>
 
-                <div class="mt-8 rounded-2xl border border-black/10 bg-white p-5">
-                  <div class="grid grid-cols-2 gap-4">
-                    <div>
-                      <p class="text-xs uppercase tracking-[0.2em] text-black/40">Precio de lista</p>
-                      <p class="mt-1 text-2xl font-semibold">{service.price}</p>
-                    </div>
+                  <div class="mt-8 rounded-2xl border border-black/10 bg-white p-5">
+                    <div class="grid grid-cols-2 gap-4">
+                      <div>
+                        <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                          Precio de lista
+                        </p>
+                        <p class="mt-1 text-2xl font-semibold">
+                          {service.price}
+                        </p>
+                      </div>
 
-                    <div>
-                      <p class="text-xs uppercase tracking-[0.2em] text-black/40">Efectivo / Transf.</p>
-                      <p class="mt-1 text-2xl font-semibold">{service.cash}</p>
+                      <div>
+                        <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                          Efectivo / Transf.
+                        </p>
+                        <p class="mt-1 text-2xl font-semibold">
+                          {service.cash}
+                        </p>
+                      </div>
                     </div>
                   </div>
-                </div>
-              </article>
-            ))}
+                </article>
+              ))
+            }
           </div>
         </section>
 
@@ -536,8 +653,12 @@ const cancellationPolicies = [
           <div class="mx-auto max-w-7xl px-4">
             <div class="grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
               <div>
-                <p class="text-sm uppercase tracking-[0.3em] text-white/45">{recoveryService.tag}</p>
-                <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+                <p class="text-sm uppercase tracking-[0.3em] text-white/45">
+                  {recoveryService.tag}
+                </p>
+                <h2
+                  class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+                >
                   {recoveryService.name}
                 </h2>
                 <p class="mt-5 text-xl leading-relaxed text-white/70">
@@ -548,27 +669,56 @@ const cancellationPolicies = [
               <div class="space-y-5 text-lg leading-relaxed text-white/65">
                 <p>{recoveryService.description}</p>
                 <p>{recoveryService.process}</p>
-                <p>{recoveryService.ideal}</p>
+
+                <div>
+                  <p class="font-semibold text-white">Ideal para:</p>
+                  <div class="mt-3 grid gap-2">
+                    {
+                      recoveryService.ideal.map((item) => (
+                        <div class="rounded-full border border-white/10 bg-white/[0.05] px-4 py-2 text-base text-white/65">
+                          ✓ {item}
+                        </div>
+                      ))
+                    }
+                  </div>
+                </div>
 
                 <blockquote class="border-l border-white/30 pl-5 text-white">
                   {recoveryService.phrase}
                 </blockquote>
 
-                <div class="mt-8 rounded-[1.5rem] border border-white/10 bg-white/[0.06] p-6">
+                <div
+                  class="mt-8 rounded-[1.5rem] border border-white/10 bg-white/[0.06] p-6"
+                >
                   <div class="grid gap-4 sm:grid-cols-2">
                     <div>
-                      <p class="text-xs uppercase tracking-[0.2em] text-white/40">Precio promocional</p>
-                      <p class="mt-1 text-3xl font-semibold">{recoveryService.price}</p>
+                      <p
+                        class="text-xs uppercase tracking-[0.2em] text-white/40"
+                      >
+                        Precio promocional
+                      </p>
+                      <p class="mt-1 text-3xl font-semibold">
+                        {recoveryService.price}
+                      </p>
                     </div>
 
                     <div>
-                      <p class="text-xs uppercase tracking-[0.2em] text-white/40">Efectivo / Transf.</p>
-                      <p class="mt-1 text-3xl font-semibold">{recoveryService.cash}</p>
+                      <p
+                        class="text-xs uppercase tracking-[0.2em] text-white/40"
+                      >
+                        Efectivo / Transf.
+                      </p>
+                      <p class="mt-1 text-3xl font-semibold">
+                        {recoveryService.cash}
+                      </p>
                     </div>
                   </div>
 
-                  <p class="mt-5 border-t border-white/10 pt-5 text-sm text-white/50">
-                    El tratamiento se realiza en un mínimo de 3 sesiones, con evaluación profesional previa.
+                  <p
+                    class="mt-5 border-t border-white/10 pt-5 text-sm text-white/50"
+                  >
+                    Generalmente se recomiendan 3 sesiones, con intervalos de 25
+                    a 30 días y evaluación profesional previa.
                   </p>
                 </div>
               </div>
@@ -580,65 +730,94 @@ const cancellationPolicies = [
         <section id="micropigmentacion" class="bg-white py-20 text-black">
           <div class="mx-auto max-w-7xl px-4">
             <div class="mb-10 max-w-3xl">
-              <p class="text-sm uppercase tracking-[0.3em] text-black/45">Segundo enfoque</p>
-              <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+              <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+                Segundo enfoque
+              </p>
+              <h2
+                class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+              >
                 Micropigmentación minimalista
               </h2>
               <p class="mt-4 text-black/60">
-                Técnicas personalizadas para reconstruir, completar o redefinir cejas, labios y ojos con un resultado armónico, elegante y auténtico.
+                Técnicas personalizadas para reconstruir, completar o redefinir
+                cejas, labios y ojos con un resultado armónico, elegante y
+                auténtico.
               </p>
+
+              <div
+                class="mt-6 rounded-2xl border border-black/10 bg-neutral-50 p-5"
+              >
+                <p class="font-semibold text-black">
+                  Información importante sobre el procedimiento
+                </p>
+                <p class="mt-2 text-sm leading-relaxed text-black/60">
+                  Todos los tratamientos de micropigmentación requieren dos
+                  sesiones obligatorias. La segunda sesión debe realizarse con
+                  un intervalo de 45 días y ambas deben completarse dentro de
+                  los 3 meses.
+                </p>
+              </div>
             </div>
 
             <div class="grid gap-6">
-              {pmuServices.map((service) => (
-                <article class="overflow-hidden rounded-[2rem] border border-black/10 bg-neutral-50">
-                  <div class="grid gap-0 lg:grid-cols-[0.82fr_1.18fr]">
-                    <div class="relative min-h-[320px]">
-                      <img
-                        src={service.image}
-                        alt={service.name}
-                        class="absolute inset-0 h-full w-full object-cover"
-                      />
-                      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"></div>
-                      <div class="absolute left-5 top-5 rounded-full bg-black/70 px-4 py-2 text-xs uppercase tracking-[0.25em] text-white/70 backdrop-blur">
-                        {service.tag}
-                      </div>
-                    </div>
-
-                    <div class="p-6 md:p-8 lg:p-10">
-                      <h3 class="text-3xl font-semibold tracking-[-0.04em]">{service.name}</h3>
-                      <p class="mt-2 text-lg text-black/65">{service.subtitle}</p>
-
-                      <div class="mt-6 space-y-4 text-black/62">
-                        <p>{service.description}</p>
-                        <p>{service.ideal}</p>
-
-                        {service.duration && (
-                          <p class="font-semibold text-black">
-                            Durabilidad estimada: <span class="text-black/65">{service.duration}</span>
-                          </p>
-                        )}
+              {
+                pmuServices.map((service) => (
+                  <article class="overflow-hidden rounded-[2rem] border border-black/10 bg-neutral-50">
+                    <div class="grid gap-0 lg:grid-cols-[0.82fr_1.18fr]">
+                      <div class="relative min-h-[320px]">
+                        <img
+                          src={service.image}
+                          alt={service.name}
+                          class="absolute inset-0 h-full w-full object-cover"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
+                        <div class="absolute left-5 top-5 rounded-full bg-black/70 px-4 py-2 text-xs uppercase tracking-[0.25em] text-white/70 backdrop-blur">
+                          {service.tag}
+                        </div>
                       </div>
 
-                      <div class="mt-8 overflow-hidden rounded-2xl border border-black/10 bg-white">
-                        <div class="grid grid-cols-3 bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60">
-                          <div>Sesión</div>
-                          <div>T.D. / T.C.</div>
-                          <div>Efectivo / Transf.</div>
+                      <div class="p-6 md:p-8 lg:p-10">
+                        <h3 class="text-3xl font-semibold tracking-[-0.04em]">
+                          {service.name}
+                        </h3>
+                        <p class="mt-2 text-lg text-black/65">
+                          {service.subtitle}
+                        </p>
+
+                        <div class="mt-6 space-y-4 text-black/62">
+                          <p>{service.description}</p>
+                          <p>{service.ideal}</p>
+
+                          {service.duration && (
+                            <p class="font-semibold text-black">
+                              Durabilidad estimada:{" "}
+                              <span class="text-black/65">
+                                {service.duration}
+                              </span>
+                            </p>
+                          )}
                         </div>
 
-                        {service.prices.map((price) => (
-                          <div class="grid grid-cols-3 border-t border-black/10 px-4 py-4 text-sm md:text-base">
-                            <div class="font-semibold">{price.session}</div>
-                            <div>{price.card}</div>
-                            <div>{price.cash}</div>
+                        <div class="mt-8 overflow-hidden rounded-2xl border border-black/10 bg-white">
+                          <div class="grid grid-cols-3 bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60">
+                            <div>Sesión</div>
+                            <div>T.D. / T.C.</div>
+                            <div>Efectivo / Transf.</div>
                           </div>
-                        ))}
+
+                          {service.prices.map((price) => (
+                            <div class="grid grid-cols-3 border-t border-black/10 px-4 py-4 text-sm md:text-base">
+                              <div class="font-semibold">{price.session}</div>
+                              <div>{price.card}</div>
+                              <div>{price.cash}</div>
+                            </div>
+                          ))}
+                        </div>
                       </div>
                     </div>
-                  </div>
-                </article>
-              ))}
+                  </article>
+                ))
+              }
             </div>
           </div>
         </section>
@@ -646,144 +825,205 @@ const cancellationPolicies = [
         <!-- REMOCIONES -->
         <section id="remociones" class="mx-auto max-w-7xl px-4 py-20">
           <div class="mb-10 max-w-3xl">
-            <p class="text-sm uppercase tracking-[0.3em] text-black/45">Correcciones</p>
-            <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+            <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+              Correcciones
+            </p>
+            <h2
+              class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+            >
               Remociones y reconstrucción de cejas
             </h2>
             <p class="mt-4 text-black/60">
-              Procesos personalizados para aclarar, corregir o reconstruir trabajos anteriores de forma progresiva y segura.
+              Procesos personalizados para aclarar, corregir o reconstruir
+              trabajos anteriores de forma progresiva y segura.
             </p>
           </div>
 
           <div class="grid gap-6 lg:grid-cols-2">
-            {removalServices.map((service) => (
-              <article class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
-                <h3 class="text-3xl font-semibold tracking-[-0.04em]">{service.name}</h3>
-                <p class="mt-3 text-lg text-black/65">{service.subtitle}</p>
+            {
+              removalServices.map((service) => (
+                <article class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
+                  <h3 class="text-3xl font-semibold tracking-[-0.04em]">
+                    {service.name}
+                  </h3>
+                  <p class="mt-3 text-lg text-black/65">{service.subtitle}</p>
 
-                <div class="mt-6 space-y-4 text-black/60">
-                  <p>{service.description}</p>
-                  <p>{service.note}</p>
+                  <div class="mt-6 space-y-4 text-black/60">
+                    <p>{service.description}</p>
+                    <p>{service.note}</p>
 
-                  {service.duration && (
-                    <p>
-                      <strong class="text-black">Duración del proceso:</strong> {service.duration}
-                    </p>
-                  )}
-                </div>
-
-                {service.packs && (
-                  <div class="mt-8 overflow-hidden rounded-2xl border border-black/10 bg-white">
-                    <div class="bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60">
-                      Packs disponibles abonando en efectivo o transferencia
-                    </div>
-
-                    {service.packs.map((pack) => (
-                      <div class="flex items-center justify-between border-t border-black/10 px-4 py-4">
-                        <span class="font-semibold">{pack.name}</span>
-                        <span>{pack.price}</span>
-                      </div>
-                    ))}
+                    {service.duration && (
+                      <p>
+                        <strong class="text-black">
+                          Duración del proceso:
+                        </strong>{" "}
+                        {service.duration}
+                      </p>
+                    )}
                   </div>
-                )}
 
-                {service.phases && (
-                  <div class="mt-8 rounded-2xl border border-black/10 bg-white p-5">
-                    <p class="text-xs uppercase tracking-[0.2em] text-black/40">Paquete especial</p>
+                  {service.packs && (
+                    <div class="mt-8 overflow-hidden rounded-2xl border border-black/10 bg-white">
+                      <div class="bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60">
+                        Packs disponibles abonando en efectivo o transferencia
+                      </div>
 
-                    <div class="mt-4 grid gap-3">
-                      {service.phases.map((phase) => (
-                        <div class="rounded-full border border-black/10 px-4 py-2 text-sm text-black/65">
-                          {phase}
+                      {service.packs.map((pack) => (
+                        <div class="flex items-center justify-between border-t border-black/10 px-4 py-4">
+                          <span class="font-semibold">{pack.name}</span>
+                          <span>{pack.price}</span>
                         </div>
                       ))}
                     </div>
+                  )}
 
-                    <div class="mt-6 border-t border-black/10 pt-5">
+                  {service.phases && (
+                    <div class="mt-8 rounded-2xl border border-black/10 bg-white p-5">
                       <p class="text-xs uppercase tracking-[0.2em] text-black/40">
-                        Valor total promocional
+                        Paquete especial
                       </p>
-                      <p class="mt-1 text-4xl font-semibold">{service.total}</p>
-                      <p class="mt-2 text-black/55">{service.perSession}</p>
+
+                      <div class="mt-4 grid gap-3">
+                        {service.phases.map((phase) => (
+                          <div class="rounded-full border border-black/10 px-4 py-2 text-sm text-black/65">
+                            {phase}
+                          </div>
+                        ))}
+                      </div>
+
+                      <div class="mt-6 border-t border-black/10 pt-5">
+                        <p class="text-xs uppercase tracking-[0.2em] text-black/40">
+                          Valor total promocional
+                        </p>
+                        <p class="mt-1 text-4xl font-semibold">
+                          {service.total}
+                        </p>
+                        <p class="mt-2 text-black/55">{service.perSession}</p>
+                      </div>
                     </div>
-                  </div>
-                )}
-              </article>
-            ))}
+                  )}
+                </article>
+              ))
+            }
           </div>
         </section>
 
         <!-- MANTENIMIENTOS -->
         <section id="mantenimientos" class="mx-auto max-w-7xl px-4 py-20">
-          <div class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-10">
+          <div
+            class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-10"
+          >
             <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
               <div>
-                <p class="text-sm uppercase tracking-[0.3em] text-black/45">Refresh anual</p>
-                <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+                <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+                  Refresh anual
+                </p>
+                <h2
+                  class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+                >
                   Mantenimiento
                 </h2>
 
                 <p class="mt-5 text-black/62">
-                  El refresh anual está pensado para realizarse en una sesión de mantenimiento, con el objetivo de renovar color, definición y prolijidad del diseño.
+                  El mantenimiento debe realizarse dentro del año posterior al
+                  tratamiento, con el objetivo de renovar color, definición y
+                  prolijidad del diseño.
                 </p>
               </div>
 
               <div class="rounded-[1.5rem] bg-black p-6 text-white">
                 <h3 class="text-xl font-semibold">Importante</h3>
                 <p class="mt-3 text-white/70">
-                  Tu refresh anual incluye 1 sesión de mantenimiento. Una segunda sesión podrá indicarse únicamente si tu piel o tu diseño necesitan un refuerzo extra.
+                  El mantenimiento se realiza dentro de los primeros 12 meses.
+                  Una vez transcurrido ese plazo, el procedimiento se considera
+                  una primera sesión y se aplica el valor correspondiente.
                 </p>
 
                 <p class="mt-3 text-white/70">
-                  En caso de necesitar una segunda sesión, el valor será el mismo correspondiente a una segunda sesión del servicio.
+                  En caso de necesitar una segunda sesión, el valor será el
+                  mismo correspondiente a una segunda sesión del servicio.
                 </p>
               </div>
             </div>
 
-            <div class="mt-8 overflow-hidden rounded-2xl border border-black/10">
-              <div class="grid grid-cols-3 bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60">
+            <div
+              class="mt-8 overflow-hidden rounded-2xl border border-black/10"
+            >
+              <div
+                class="grid grid-cols-3 bg-black px-4 py-3 text-xs uppercase tracking-[0.18em] text-white/60"
+              >
                 <div>Técnica</div>
                 <div>T.D. / T.C.</div>
                 <div>Efectivo / Transf.</div>
               </div>
 
-              {maintenance.map((item) => (
-                <div class="grid grid-cols-3 border-t border-black/10 bg-white px-4 py-4 text-sm md:text-base">
-                  <div class="font-semibold">{item.name}</div>
-                  <div>{item.card}</div>
-                  <div>{item.cash}</div>
-                </div>
-              ))}
+              {
+                maintenance.map((item) => (
+                  <div class="grid grid-cols-3 border-t border-black/10 bg-white px-4 py-4 text-sm md:text-base">
+                    <div class="font-semibold">{item.name}</div>
+                    <div>{item.card}</div>
+                    <div>{item.cash}</div>
+                  </div>
+                ))
+              }
             </div>
           </div>
         </section>
 
         <!-- LA JEFA / LIZ -->
         <section id="la-jefa" class="bg-black py-20 text-white">
-          <div class="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[0.8fr_1.2fr]">
+          <div
+            class="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[0.8fr_1.2fr]"
+          >
             <div>
-              <p class="text-sm uppercase tracking-[0.3em] text-white/45">La Jefa</p>
-              <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+              <p class="text-sm uppercase tracking-[0.3em] text-white/45">
+                La Jefa
+              </p>
+
+              <h2
+                class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+              >
                 Quién es Liz Sánchez
               </h2>
             </div>
 
             <div class="space-y-5 text-lg leading-relaxed text-white/68">
               <p>
-                Liz Sánchez es la fundadora de La Jefa Studio, Advanced Artist y PMU Educator.
-                Su trabajo se enfoca en técnicas minimalistas y personalizadas de micropigmentación, recuperación de cejas naturales y diseño facial.
+                Soy Liz Sánchez, fundadora de La Jefa, artista y formadora
+                internacional con más de 15 años de trayectoria, dedicada a
+                ayudar a mujeres a redescubrir su mejor versión a través de la
+                belleza.
               </p>
 
               <p>
-                La Jefa nace de una mirada clara: acompañar a cada mujer desde un lugar profesional, honesto y personalizado, entendiendo que no todas necesitan lo mismo.
+                La Jefa nació con una convicción muy clara: la belleza no
+                empieza cuando cambiás algo de vos. Empieza cuando decidís
+                elegirte.
               </p>
 
               <p>
-                Ser “La Jefa” no tiene que ver con imponer una imagen. Tiene que ver con recuperar seguridad, decisión y autenticidad. Es sentirse dueña de una misma, de su rostro, de su proceso y de la forma en la que quiere verse.
+                Elegirte es darte tiempo. Priorizarte. Invertir en vos. Sentirte
+                escuchada. Encontrar un espacio donde cada detalle está pensado
+                para que vuelvas a verte y sentirte bien, sin dejar de ser quien
+                sos.
               </p>
 
-              <blockquote class="border-l border-white/30 pl-5 text-white">
-                “La belleza no se copia. Se interpreta.”
+              <p>
+                Por eso cada tratamiento comienza entendiendo a la persona antes
+                que al procedimiento. Porque cada mujer tiene una historia, una
+                identidad y una belleza que merece ser respetada.
+              </p>
+
+              <p>
+                Más que transformar rostros, en La Jefa buscamos que cada mujer
+                vuelva a mirarse con seguridad, confianza y orgullo.
+              </p>
+
+              <blockquote
+                class="border-l border-white/30 pl-5 text-xl font-medium text-white"
+              >
+                La Jefa no es solo un estudio de belleza. Es un lugar donde
+                volver a elegirte.
               </blockquote>
             </div>
           </div>
@@ -792,40 +1032,58 @@ const cancellationPolicies = [
         <!-- PAGOS -->
         <section id="pagos" class="mx-auto max-w-7xl px-4 py-20">
           <div class="grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
-            <div class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
-              <p class="text-sm uppercase tracking-[0.3em] text-black/45">Información</p>
-              <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em]">Formas de pago</h2>
+            <div
+              class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8"
+            >
+              <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+                Información
+              </p>
+              <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em]">
+                Formas de pago
+              </h2>
 
               <p class="mt-5 text-black/60">
-                Los valores de micropigmentación, remociones y paquetes correctivos pueden estar expresados en USD. Los servicios de cejas naturales y complementarios se expresan en pesos argentinos.
+                Los valores de micropigmentación, remociones y paquetes
+                correctivos pueden estar expresados en USD. Los servicios de
+                cejas naturales y complementarios se expresan en pesos
+                argentinos.
               </p>
             </div>
 
-            <div class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8">
+            <div
+              class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-8"
+            >
               <div class="grid gap-3 sm:grid-cols-2">
-                {paymentMethods.map((method) => (
-                  <div class="rounded-2xl border border-black/10 bg-white p-4 text-black/68">
-                    {method}
-                  </div>
-                ))}
+                {
+                  paymentMethods.map((method) => (
+                    <div class="rounded-2xl border border-black/10 bg-white p-4 text-black/68">
+                      {method}
+                    </div>
+                  ))
+                }
               </div>
 
               <div class="mt-6 rounded-2xl bg-black p-5 text-white">
                 <p class="font-semibold">
-                  Una vez realizada la reserva, el valor del servicio queda congelado.
+                  Una vez realizada la reserva, el valor del servicio queda
+                  congelado.
                 </p>
 
                 <p class="mt-2 text-sm text-white/70">
-                  La seña se descuenta del valor final del servicio al momento de abonar la sesión.
+                  La seña se descuenta del valor final del servicio al momento
+                  de abonar la sesión.
                 </p>
               </div>
 
               <p class="mt-5 text-sm text-black/50">
-                Los valores en pesos se calculan según la cotización vigente al momento de abonar la seña o realizar el pago correspondiente.
+                Los valores en pesos se calculan según la cotización vigente al
+                momento de abonar la seña o realizar el pago correspondiente.
               </p>
 
               <p class="mt-3 text-sm text-black/50">
-                En paquetes correctivos, el valor del dólar para realizar la conversión se congela al momento de abonar la seña correspondiente a cada sesión.
+                En paquetes correctivos, el valor del dólar para realizar la
+                conversión se congela al momento de abonar la seña
+                correspondiente a cada sesión.
               </p>
             </div>
           </div>
@@ -833,22 +1091,30 @@ const cancellationPolicies = [
 
         <!-- POLÍTICAS -->
         <section id="politicas" class="mx-auto max-w-7xl px-4 py-20">
-          <div class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-10">
-            <p class="text-sm uppercase tracking-[0.3em] text-black/45">Reservas</p>
-            <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+          <div
+            class="rounded-[2rem] border border-black/10 bg-neutral-50 p-6 md:p-10"
+          >
+            <p class="text-sm uppercase tracking-[0.3em] text-black/45">
+              Reservas
+            </p>
+            <h2
+              class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+            >
               Políticas de cancelación
             </h2>
 
             <div class="mt-8 grid gap-4">
-              {cancellationPolicies.map((policy, index) => (
-                <div class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
-                  <div class="flex size-8 shrink-0 items-center justify-center rounded-full bg-black text-sm font-semibold text-white">
-                    {index + 1}
-                  </div>
+              {
+                cancellationPolicies.map((policy, index) => (
+                  <div class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+                    <div class="flex size-8 shrink-0 items-center justify-center rounded-full bg-black text-sm font-semibold text-white">
+                      {index + 1}
+                    </div>
 
-                  <p class="text-black/70">{policy}</p>
-                </div>
-              ))}
+                    <p class="text-black/70">{policy}</p>
+                  </div>
+                ))
+              }
             </div>
           </div>
         </section>
@@ -857,13 +1123,18 @@ const cancellationPolicies = [
         <section class="mx-auto max-w-7xl px-4 py-20">
           <div class="rounded-[2rem] bg-black p-8 text-white md:p-12">
             <div class="max-w-3xl">
-              <p class="text-sm uppercase tracking-[0.3em] text-white/45">Reservá tu turno</p>
-              <h2 class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl">
+              <p class="text-sm uppercase tracking-[0.3em] text-white/45">
+                Reservá tu turno
+              </p>
+              <h2
+                class="mt-3 text-4xl font-semibold tracking-[-0.04em] md:text-6xl"
+              >
                 Encontrá la opción ideal para vos.
               </h2>
 
               <p class="mt-5 text-white/65">
-                Si tenés dudas sobre qué servicio o técnica es la indicada, escribinos y te orientamos antes de reservar.
+                Si tenés dudas sobre qué servicio o técnica es la indicada,
+                escribinos y te orientamos antes de reservar.
               </p>
 
               <div class="mt-8 flex flex-wrap gap-3">
@@ -891,8 +1162,13 @@ const cancellationPolicies = [
       </main>
 
       <footer class="border-t border-black/10">
-        <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-10 text-sm text-black/45 md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} {site.brand}. Todos los derechos reservados.</p>
+        <div
+          class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-10 text-sm text-black/45 md:flex-row md:items-center md:justify-between"
+        >
+          <p>
+            © {new Date().getFullYear()}
+            {site.brand}. Todos los derechos reservados.
+          </p>
           <p>{site.founder} · {site.role}</p>
         </div>
       </footer>
